@@ -1,0 +1,688 @@
+okved,industry_name,msp_companies,companies_with_fin_2025,total_revenue_rub,median_revenue_rub,total_employees,companies_with_tax_debt,tax_debt_share_pct,firmkarta_url
+41.20,Строительство зданий,122153,103463,6678620304000.00,5870000.0,550091,56294,46.1,https://firmkarta.ru/otrasl/41-20-stroitelstvo-zhilykh-i-nezhilykh-zdaniy/
+68.20,Аренда недвижимости,102049,95633,2700501380000.00,5834000.0,293551,20830,20.4,https://firmkarta.ru/otrasl/68-20-arenda-i-upravlenie-sobstvennym-ili-arendovannym/
+46.90,Оптовая торговля без специализации,65289,55665,4832984995000.00,11487000.0,201375,21717,33.3,https://firmkarta.ru/otrasl/46-90-torgovlya-optovaya-nespetsializirovannaya/
+46.73,Оптовая торговля стройматериалами,54771,48678,3648903513000.00,14034000.0,182255,19866,36.3,https://firmkarta.ru/otrasl/46-73-torgovlya-optovaya-lesomaterialami-stroitelnymi/
+49.41,Грузовые автоперевозки,51038,42837,2532364411000.00,12703000.0,245835,23595,46.2,https://firmkarta.ru/otrasl/49-41-deyatelnost-avtomobilnogo-gruzovogo-transporta/
+68.32,Управление недвижимостью,45920,29491,1380579426000.00,12776000.0,277858,11256,24.5,https://firmkarta.ru/otrasl/68-32-upravlenie-nedvizhimym-imushchestvom-za/
+56.10,Рестораны и доставка еды,42984,36622,1986425170000.00,13868000.0,343873,14286,33.2,https://firmkarta.ru/otrasl/56-10-deyatelnost-restoranov-i-uslugi-po-dostavke/
+46.69,Оптовая торговля оборудованием,42034,38377,3317278693000.00,15576000.0,144903,11245,26.8,https://firmkarta.ru/otrasl/46-69-torgovlya-optovaya-prochimi-mashinami-i/
+62.01,Разработка программ,36902,29102,1589306970962.00,4811500.0,267014,9222,25.0,https://firmkarta.ru/otrasl/62-01-razrabotka-kompyuternogo-programmnogo/
+71.12,Инженерные изыскания и проектирование,35662,31417,1626485173343.00,3811000.0,164336,10332,29.0,https://firmkarta.ru/otrasl/71-12-deyatelnost-v-oblasti-inzhenernykh-izyskaniy/
+47.91,Интернет-торговля,31883,19345,645858361268.00,2728000.0,38773,8821,27.7,https://firmkarta.ru/otrasl/47-91-torgovlya-roznichnaya-po-pochte-ili-po/
+52.21,Обслуживание сухопутного транспорта,30707,4218,213830544000.00,3333500.0,31470,1446,4.7,https://firmkarta.ru/otrasl/52-21-deyatelnost-vspomogatelnaya-svyazannaya-s/
+43.21,Электромонтажные работы,29842,26337,1134488534000.00,8072000.0,145320,10475,35.1,https://firmkarta.ru/otrasl/43-21-proizvodstvo-elektromontazhnykh-rabot/
+86.23,Стоматология,24625,23064,706681538000.00,8450500.0,174127,4657,18.9,https://firmkarta.ru/otrasl/86-23-stomatologicheskaya-praktika/
+69.10,Юридические услуги,24342,20790,233069545947.00,861000.0,52803,7992,32.8,https://firmkarta.ru/otrasl/69-10-deyatelnost-v-oblasti-prava/
+52.29,Экспедирование грузов,23006,20820,1481865907000.00,14398000.0,100131,7018,30.5,https://firmkarta.ru/otrasl/52-29-deyatelnost-vspomogatelnaya-prochaya-svyazannaya/
+69.20,Бухгалтерские услуги и аудит,21619,19402,181058172000.00,2208000.0,73325,6008,27.8,https://firmkarta.ru/otrasl/69-20-deyatelnost-po-okazaniyu-uslug-v-oblasti/
+47.11,Продуктовые магазины,19956,16545,976771675000.00,8572000.0,90638,5851,29.3,https://firmkarta.ru/otrasl/47-11-torgovlya-roznichnaya-preimushchestvenno/
+45.20,Ремонт и обслуживание автомобилей,19796,16889,560505946000.00,5069000.0,82564,6334,32.0,https://firmkarta.ru/otrasl/45-20-tekhnicheskoe-obsluzhivanie-i-remont/
+70.22,Бизнес-консалтинг,19521,16645,631210608000.00,1521000.0,64975,5301,27.2,https://firmkarta.ru/otrasl/70-22-konsultirovanie-po-voprosam-kommercheskoy/
+45.31,Оптовая торговля автозапчастями,19072,16963,1271949392000.00,15299000.0,68558,5568,29.2,https://firmkarta.ru/otrasl/45-31-torgovlya-optovaya-avtomobilnymi-detalyami-uzlami/
+80.10,Охранные услуги,17331,16048,675892974000.00,20145500.0,344946,5043,29.1,https://firmkarta.ru/otrasl/80-10-deyatelnost-okhrannykh-sluzhb-v-tom-chisle/
+73.11,Рекламные агентства,17137,15037,618045624000.00,5678000.0,57355,4992,29.1,https://firmkarta.ru/otrasl/73-11-deyatelnost-reklamnykh-agentstv/
+72.19,Научные исследования и разработки,17012,13833,640639782000.00,1070000.0,68592,4312,25.3,https://firmkarta.ru/otrasl/72-19-nauchnye-issledovaniya-i-razrabotki-v-oblasti/
+79.11,Туристические агентства,14650,13292,272288049000.00,1568000.0,31440,3847,26.3,https://firmkarta.ru/otrasl/79-11-deyatelnost-turisticheskikh-agentstv/
+01.11,Выращивание зерновых,14561,8825,761442742000.00,21097000.0,117677,3080,21.2,https://firmkarta.ru/otrasl/01-11-vyrashchivanie-zernovykh-krome-risa-zernobobovykh/
+43.99,Прочие строительные работы,14485,12697,721014342000.00,9925000.0,83861,6149,42.5,https://firmkarta.ru/otrasl/43-99-raboty-stroitelnye-spetsializirovannye-prochie-ne/
+46.71,Оптовая торговля топливом,14057,12456,1580519800000.00,15962000.0,45103,4933,35.1,https://firmkarta.ru/otrasl/46-71-torgovlya-optovaya-tverdym-zhidkim-i-gazoobraznym/
+43.22,Монтаж отопления и сантехники,13956,12437,504370813000.00,8221000.0,70659,5006,35.9,https://firmkarta.ru/otrasl/43-22-proizvodstvo-sanitarno-tekhnicheskikh-rabot/
+46.49,Оптовая торговля бытовыми товарами,13518,12419,789416380000.00,10643000.0,49634,3731,27.6,https://firmkarta.ru/otrasl/46-49-torgovlya-optovaya-prochimi-bytovymi-tovarami/
+71.20,Испытания и сертификация,13053,11876,274500918000.00,4661500.0,60630,3215,24.6,https://firmkarta.ru/otrasl/71-20-tekhnicheskie-ispytaniya-issledovaniya-analiz-i/
+46.46,Оптовая торговля лекарствами,13049,12010,1292803761000.00,23964000.0,49295,2649,20.3,https://firmkarta.ru/otrasl/46-46-torgovlya-optovaya-farmatsevticheskoy-produktsiey/
+25.11,Производство металлоконструкций,12495,11036,933086428000.00,16825500.0,101794,5381,43.1,https://firmkarta.ru/otrasl/25-11-proizvodstvo-stroitelnykh-metallicheskikh/
+43.29,Прочие строительно-монтажные работы,12357,10345,580525680635.00,9276000.0,61742,5264,42.6,https://firmkarta.ru/otrasl/43-29-proizvodstvo-prochikh-stroitelno-montazhnykh-rabot/
+71.11,Архитектурные бюро,11901,10791,378956996000.00,5893000.0,67189,3926,33.0,https://firmkarta.ru/otrasl/71-11-deyatelnost-v-oblasti-arkhitektury/
+68.31,Агентства недвижимости,11743,10661,156525270000.00,1099000.0,29204,3604,30.7,https://firmkarta.ru/otrasl/68-31-deyatelnost-agentstv-nedvizhimosti-za/
+33.12,Ремонт машин и оборудования,11587,10640,494050752000.00,10221500.0,85495,3482,30.1,https://firmkarta.ru/otrasl/33-12-remont-mashin-i-oborudovaniya/
+47.25,Розничная торговля напитками,10816,9683,586166124000.00,8852000.0,43989,3022,27.9,https://firmkarta.ru/otrasl/47-25-torgovlya-roznichnaya-napitkami-v/
+46.72,Оптовая торговля металлами,10415,9329,835597142000.00,17900000.0,31719,3395,32.6,https://firmkarta.ru/otrasl/46-72-torgovlya-optovaya-metallami-i-metallicheskimi/
+68.10,Покупка и продажа недвижимости,9923,8750,314532291000.00,809000.0,13292,2937,29.6,https://firmkarta.ru/otrasl/68-10-pokupka-i-prodazha-sobstvennogo-nedvizhimogo/
+42.11,Строительство дорог,9839,8725,859454896000.00,20968000.0,78478,4891,49.7,https://firmkarta.ru/otrasl/42-11-stroitelstvo-avtomobilnykh-dorog-i-avtomagistraley/
+42.21,Строительство инженерных сетей,9831,8724,614414274000.00,11778500.0,69707,4144,42.2,https://firmkarta.ru/otrasl/42-21-stroitelstvo-inzhenernykh-kommunikatsiy-dlya/
+46.74,Оптовая торговля сантехникой,9800,8948,637224141000.00,14246500.0,35501,2824,28.8,https://firmkarta.ru/otrasl/46-74-torgovlya-optovaya-skobyanymi-izdeliyami/
+63.11,Обработка данных и хостинг,9772,8313,368713786000.00,3772000.0,56115,2499,25.6,https://firmkarta.ru/otrasl/63-11-deyatelnost-po-obrabotke-dannykh-predostavlenie/
+41.2,Строительство зданий (ОКВЭД 41.2),9496,8672,511257557000.00,4500000.0,49072,4049,42.6,https://firmkarta.ru/otrasl/41-2-stroitelstvo-zhilykh-i-nezhilykh-zdaniy/
+55.10,Гостиницы,9450,8384,388968410000.00,7428000.0,74384,3037,32.1,https://firmkarta.ru/otrasl/55-10-deyatelnost-gostinits-i-prochikh-mest-dlya/
+86.21,Общая врачебная практика,9193,8522,357075209000.00,10120000.0,86179,2122,23.1,https://firmkarta.ru/otrasl/86-21-obshchaya-vrachebnaya-praktika/
+47.73,Аптеки,9107,8243,956990685029.00,21760000.0,79766,2529,27.8,https://firmkarta.ru/otrasl/47-73-torgovlya-roznichnaya-lekarstvennymi-sredstvami-v/
+46.38,Оптовая торговля рыбой и продуктами,8782,7878,903210960000.00,17636000.0,35288,2512,28.6,https://firmkarta.ru/otrasl/46-38-torgovlya-optovaya-prochimi-pishchevymi/
+46.31,Оптовая торговля овощами и фруктами,8487,6771,1905628042000.00,19716000.0,21588,2965,34.9,https://firmkarta.ru/otrasl/46-31-torgovlya-optovaya-fruktami-i-ovoshchami/
+46.75,Оптовая торговля химической продукцией,8440,7684,791120758000.00,18578500.0,26305,2078,24.6,https://firmkarta.ru/otrasl/46-75-torgovlya-optovaya-khimicheskimi-produktami/
+82.99,Прочие услуги для бизнеса,8416,7212,234930968000.00,2501000.0,37847,2474,29.4,https://firmkarta.ru/otrasl/82-99-deyatelnost-po-predostavleniyu-prochikh/
+47.52,Хозяйственные и строительные магазины,8388,7452,273997422000.00,6935500.0,28875,2838,33.8,https://firmkarta.ru/otrasl/47-52-torgovlya-roznichnaya-skobyanymi-izdeliyami/
+47.19,Универсальные магазины,8065,6661,232869078000.00,5955000.0,35163,2478,30.7,https://firmkarta.ru/otrasl/47-19-torgovlya-roznichnaya-prochaya-v/
+46.21,Оптовая торговля зерном и кормами,8050,7022,717862160000.00,8060000.0,18894,2657,33.0,https://firmkarta.ru/otrasl/46-21-torgovlya-optovaya-zernom-neobrabotannym-tabakom/
+49.42,Переезды и перевозка вещей,7901,5963,315255323000.00,10088000.0,21813,3662,46.3,https://firmkarta.ru/otrasl/49-42-predostavlenie-uslug-po-perevozkam/
+86.10,Больницы,7764,7119,437403683000.00,17775000.0,98977,1955,25.2,https://firmkarta.ru/otrasl/86-10-deyatelnost-bolnichnykh-organizatsiy/
+62.02,IT-консалтинг,7596,6437,259577989000.00,4988000.0,40367,1867,24.6,https://firmkarta.ru/otrasl/62-02-deyatelnost-konsultativnaya-i-raboty-v-oblasti/
+86.90,Медицинские услуги,7167,6324,319917815000.00,6694500.0,48248,1869,26.1,https://firmkarta.ru/otrasl/86-90-deyatelnost-v-oblasti-meditsiny-prochaya/
+52.10,Склады и хранение,7140,5067,358857282000.00,14112000.0,63375,1804,25.3,https://firmkarta.ru/otrasl/52-10-deyatelnost-po-skladirovaniyu-i-khraneniyu/
+96.02,Парикмахерские и салоны красоты,7014,6145,57102687000.00,1607000.0,23797,2139,30.5,https://firmkarta.ru/otrasl/96-02-predostavlenie-uslug-parikmakherskimi-i-salonami/
+46.43,Оптовая торговля бытовой техникой,6927,6302,452505258000.00,10555500.0,23782,1936,27.9,https://firmkarta.ru/otrasl/46-43-torgovlya-optovaya-bytovymi-elektrotovarami/
+45.11,Продажа автомобилей,6906,5634,772720162000.00,6135000.0,30776,2086,30.2,https://firmkarta.ru/otrasl/45-11-torgovlya-legkovymi-avtomobilyami-i-gruzovymi/
+62.09,Прочие IT-услуги,6886,5987,270280079000.00,4418000.0,35536,1886,27.4,https://firmkarta.ru/otrasl/62-09-deyatelnost-svyazannaya-s-ispolzovaniem/
+49.4,Грузовой автотранспорт и перевозки (ОКВЭД 49.4),6710,6380,360044638000.00,9322000.0,47080,2804,41.8,https://firmkarta.ru/otrasl/49-4-deyatelnost-avtomobilnogo-gruzovogo-transporta-i/
+46.51,Оптовая торговля компьютерами,6595,5973,446430871000.00,11100000.0,21360,1492,22.6,https://firmkarta.ru/otrasl/46-51-torgovlya-optovaya-kompyuterami-periferiynymi/
+43.12,Подготовка строительных площадок,6494,5775,337341809000.00,6683000.0,35239,2865,44.1,https://firmkarta.ru/otrasl/43-12-podgotovka-stroitelnoy-ploshchadki/
+93.29,Организация отдыха и развлечений,6190,5281,197123837000.00,2557000.0,16269,1935,31.3,https://firmkarta.ru/otrasl/93-29-deyatelnost-po-organizatsii-otdykha-i/
+47.59,Магазины мебели и товаров для дома,6076,5424,183297453000.00,7875000.0,24770,2102,34.6,https://firmkarta.ru/otrasl/47-59-torgovlya-roznichnaya-mebelyu-osvetitelnymi/
+45.32,Магазины автозапчастей,5954,5124,164022598000.00,6867000.0,18604,1947,32.7,https://firmkarta.ru/otrasl/45-32-torgovlya-roznichnaya-avtomobilnymi-detalyami/
+25.62,Механическая обработка металла,5914,5319,404842902000.00,16215000.0,52124,2056,34.8,https://firmkarta.ru/otrasl/25-62-obrabotka-metallicheskikh-izdeliy-mekhanicheskaya/
+16.10,Лесопиление,5534,4876,223142544000.00,8074000.0,37068,2496,45.1,https://firmkarta.ru/otrasl/16-10-raspilovka-i-stroganie-drevesiny/
+64.99,Прочие финансовые услуги,5398,4146,504502302000.00,1492000.0,6113,1077,20.0,https://firmkarta.ru/otrasl/64-99-predostavlenie-prochikh-finansovykh-uslug-krome/
+61.10,Проводная связь и интернет,5314,5013,248711982000.00,11125000.0,41828,1254,23.6,https://firmkarta.ru/otrasl/61-10-deyatelnost-v-oblasti-svyazi-na-baze-provodnykh/
+43.39,Отделочные работы,5253,4312,166477243000.00,5010500.0,17981,2298,43.7,https://firmkarta.ru/otrasl/43-39-proizvodstvo-prochikh-otdelochnykh-i/
+47.78,Прочие специализированные магазины,5247,4454,138672124000.00,6000000.0,21829,1475,28.1,https://firmkarta.ru/otrasl/47-78-torgovlya-roznichnaya-prochaya-v/
+95.11,Ремонт компьютеров,5245,4792,82703936000.00,3772500.0,18094,1369,26.1,https://firmkarta.ru/otrasl/95-11-remont-kompyuterov-i-periferiynogo-kompyuternogo/
+71.1,Архитектура и инженерные изыскания (ОКВЭД 71.1),5230,4998,167495961000.00,5334000.0,29294,1694,32.4,https://firmkarta.ru/otrasl/71-1-deyatelnost-v-oblasti-arkhitektury-inzhenernykh/
+46.34,Оптовая торговля напитками,5083,4412,489494152000.00,12958000.0,28228,1673,32.9,https://firmkarta.ru/otrasl/46-34-torgovlya-optovaya-napitkami/
+18.12,Типографии,5047,4656,204754084000.00,9600500.0,34477,1400,27.7,https://firmkarta.ru/otrasl/18-12-prochie-vidy-poligraficheskoy-deyatelnosti/
+46.41,Оптовая торговля текстилем,5032,4468,280059247000.00,11427000.0,16015,1533,30.5,https://firmkarta.ru/otrasl/46-41-torgovlya-optovaya-tekstilnymi-izdeliyami/
+77.32,Аренда строительной техники,4988,4342,180618111000.00,10097000.0,17172,2122,42.5,https://firmkarta.ru/otrasl/77-32-arenda-i-lizing-stroitelnykh-mashin-i/
+35.30,Теплоснабжение,4967,4659,241967621000.00,15130000.0,52870,1834,36.9,https://firmkarta.ru/otrasl/35-30-proizvodstvo-peredacha-i-raspredelenie-para-i/
+46.42,Оптовая торговля одеждой и обувью,4828,4222,274374301000.00,9288000.0,17666,1421,29.4,https://firmkarta.ru/otrasl/46-42-torgovlya-optovaya-odezhdoy-i-obuvyu/
+56.29,Столовые и корпоративное питание,4476,3481,238491142000.00,20688000.0,60360,1244,27.8,https://firmkarta.ru/otrasl/56-29-deyatelnost-predpriyatiy-obshchestvennogo/
+68.2,Аренда недвижимости (ОКВЭД 68.2),4434,4267,105746329000.00,6290000.0,11915,948,21.4,https://firmkarta.ru/otrasl/68-2-arenda-i-upravlenie-sobstvennym-ili-arendovannym/
+46.32,Оптовая торговля мясом,4424,3899,538695077000.00,25207000.0,16770,1330,30.1,https://firmkarta.ru/otrasl/46-32-torgovlya-optovaya-myasom-i-myasnymi-produktami/
+23.61,Производство бетонных изделий,4418,3928,306908565000.00,10868000.0,38847,1984,44.9,https://firmkarta.ru/otrasl/23-61-proizvodstvo-izdeliy-iz-betona-dlya-ispolzovaniya/
+46.61,Оптовая торговля сельхозтехникой,4323,3948,315707043000.00,18867500.0,16712,1258,29.1,https://firmkarta.ru/otrasl/46-61-torgovlya-optovaya-mashinami-oborudovaniem-i/
+74.90,Прочие профессиональные услуги,4319,3768,103362209000.00,3204500.0,17785,1004,23.2,https://firmkarta.ru/otrasl/74-90-deyatelnost-professionalnaya-nauchnaya-i/
+81.22,Уборка зданий и помещений,4298,3931,173273566000.00,9877000.0,44515,1397,32.5,https://firmkarta.ru/otrasl/81-22-deyatelnost-po-chistke-i-uborke-zhilykh-zdaniy-i/
+77.39,Аренда прочего оборудования,4268,3959,172981236000.00,5618000.0,13128,1170,27.4,https://firmkarta.ru/otrasl/77-39-arenda-i-lizing-prochikh-vidov-transporta/
+25.99,Производство металлических изделий,4267,3784,275043230000.00,18346500.0,41968,1534,36.0,https://firmkarta.ru/otrasl/25-99-proizvodstvo-prochikh-gotovykh-metallicheskikh/
+45.3,Торговля автозапчастями (ОКВЭД 45.3),4246,4064,235613636000.00,10208500.0,16466,1196,28.2,https://firmkarta.ru/otrasl/45-3-torgovlya-avtomobilnymi-detalyami-uzlami-i/
+85.41,Дополнительное образование,4205,3503,65642334000.00,1267000.0,13050,1333,31.7,https://firmkarta.ru/otrasl/85-41-obrazovanie-dopolnitelnoe-detey-i-vzroslykh/
+85.42,Обучение и повышение квалификации,4116,3626,47715634000.00,2490000.0,12839,1115,27.1,https://firmkarta.ru/otrasl/85-42-obrazovanie-professionalnoe-dopolnitelnoe/
+41.10,Девелопмент,4112,3394,156598263000.00,3289000.0,13056,1843,44.8,https://firmkarta.ru/otrasl/41-10-razrabotka-stroitelnykh-proektov/
+81.10,Комплексное обслуживание зданий,4099,3098,141863949000.00,12683500.0,37447,1221,29.8,https://firmkarta.ru/otrasl/81-10-deyatelnost-po-kompleksnomu-obsluzhivaniyu/
+08.12,Песчаные и гравийные карьеры,4098,3644,126957142000.00,630500.0,15925,2045,49.9,https://firmkarta.ru/otrasl/08-12-razrabotka-graviynykh-i-peschanykh-karerov/
+46.4,Оптовая торговля потребительскими товарами (ОКВЭД 46.4),4046,3873,195339447000.00,6900000.0,13671,1124,27.8,https://firmkarta.ru/otrasl/46-4-torgovlya-optovaya-neprodovolstvennymi/
+38.32,Переработка вторсырья,3982,3612,286116139000.00,10589500.0,21187,1421,35.7,https://firmkarta.ru/otrasl/38-32-utilizatsiya-otsortirovannykh-materialov/
+59.11,Производство фильмов и видео,3962,3447,194676397000.00,1505000.0,7425,1013,25.6,https://firmkarta.ru/otrasl/59-11-proizvodstvo-kinofilmov-videofilmov-i/
+81.29,Прочие услуги по уборке,3953,3515,97067298000.00,6465000.0,27605,1209,30.6,https://firmkarta.ru/otrasl/81-29-deyatelnost-po-chistke-i-uborke-prochaya/
+47.30,Автозаправочные станции,3898,3486,306570381000.00,20318000.0,26731,1224,31.4,https://firmkarta.ru/otrasl/47-30-torgovlya-roznichnaya-motornym-toplivom-v/
+07.29,Добыча цветных металлов,3887,3199,237199883000.00,,15431,1717,44.2,https://firmkarta.ru/otrasl/07-29-dobycha-rud-prochikh-tsvetnykh-metallov/
+43.32,Столярные и плотничные работы,3838,3315,112573178000.00,4856000.0,11772,1545,40.3,https://firmkarta.ru/otrasl/43-32-raboty-stolyarnye-i-plotnichnye/
+31.09,Производство мебели,3805,3344,151787458000.00,9511500.0,32258,1490,39.2,https://firmkarta.ru/otrasl/31-09-proizvodstvo-prochey-mebeli/
+46.13,Агенты по продаже стройматериалов,3801,3345,198679798000.00,7641000.0,9360,1526,40.1,https://firmkarta.ru/otrasl/46-13-deyatelnost-agentov-po-optovoy-torgovle/
+31.01,Производство офисной мебели,3778,3384,159857320000.00,8743500.0,26630,1510,40.0,https://firmkarta.ru/otrasl/31-01-proizvodstvo-mebeli-dlya-ofisov-i-predpriyatiy/
+25.61,Обработка и покрытие металлов,3766,3412,201516600000.00,13753000.0,28563,1385,36.8,https://firmkarta.ru/otrasl/25-61-obrabotka-metallov-i-nanesenie-pokrytiy-na-metally/
+46.52,Оптовая торговля электроникой,3740,3180,273187192000.00,13668500.0,10233,1029,27.5,https://firmkarta.ru/otrasl/46-52-torgovlya-optovaya-elektronnym-i/
+64.92,Выдача займов,3736,712,69362594000.00,1502000.0,4070,407,10.9,https://firmkarta.ru/otrasl/64-92-predostavlenie-zaymov-i-prochikh-vidov-kredita/
+69,Право и бухгалтерский учет (ОКВЭД 69),3733,3503,39052337000.00,1140000.0,10208,1151,30.8,https://firmkarta.ru/otrasl/69-deyatelnost-v-oblasti-prava-i-bukhgalterskogo/
+47.71,Магазины одежды,3669,3164,124619847000.00,3594500.0,19527,1322,36.0,https://firmkarta.ru/otrasl/47-71-torgovlya-roznichnaya-odezhdoy-v/
+02.20,Лесозаготовки,3548,3179,129968776000.00,8769000.0,21995,1524,43.0,https://firmkarta.ru/otrasl/02-20-lesozagotovki/
+10.71,Производство хлеба и выпечки,3546,2954,171555636000.00,14697500.0,45513,1199,33.8,https://firmkarta.ru/otrasl/10-71-proizvodstvo-khleba-i-muchnykh-konditerskikh/
+46.33,Оптовая торговля молочными продуктами,3519,3096,496909623000.00,30949500.0,15317,950,27.0,https://firmkarta.ru/otrasl/46-33-torgovlya-optovaya-molochnymi-produktami-yaytsami/
+22.23,Пластиковые строительные изделия,3445,3114,260435774000.00,14970500.0,31501,1208,35.1,https://firmkarta.ru/otrasl/22-23-proizvodstvo-plastmassovykh-izdeliy-ispolzuemykh/
+70.10,Головные офисы,3407,2873,395195388000.00,2348000.0,17311,920,27.0,https://firmkarta.ru/otrasl/70-10-deyatelnost-golovnykh-ofisov/
+46.77,Оптовая торговля ломом и отходами,3391,3128,331943375000.00,19873000.0,13651,1048,30.9,https://firmkarta.ru/otrasl/46-77-torgovlya-optovaya-otkhodami-i-lomom/
+46.45,Оптовая торговля косметикой,3338,2965,263970108000.00,9317000.0,16675,886,26.5,https://firmkarta.ru/otrasl/46-45-torgovlya-optovaya-parfyumernymi-i/
+46.47,Оптовая торговля мебелью,3320,2995,156840904000.00,10073000.0,11468,1064,32.0,https://firmkarta.ru/otrasl/46-47-torgovlya-optovaya-mebelyu-kovrami-i-osvetitelnym/
+49.31,Городские пассажирские перевозки,3317,3020,163713235000.00,14090500.0,43634,1222,36.8,https://firmkarta.ru/otrasl/49-31-deyatelnost-sukhoputnogo-passazhirskogo/
+56.30,Бары и подача напитков,3306,2656,75113524000.00,6814000.0,12560,1050,31.8,https://firmkarta.ru/otrasl/56-30-podacha-napitkov/
+16.23,Производство столярных изделий,3299,2962,119452612000.00,5291000.0,20366,1355,41.1,https://firmkarta.ru/otrasl/16-23-proizvodstvo-prochikh-derevyannykh-stroitelnykh/
+46.19,Агенты по оптовой торговле,3286,2730,143681450000.00,5451500.0,7527,1119,34.1,https://firmkarta.ru/otrasl/46-19-deyatelnost-agentov-po-optovoy-torgovle/
+43.11,Снос зданий,3263,2883,129110763000.00,4323000.0,13558,1609,49.3,https://firmkarta.ru/otrasl/43-11-razborka-i-snos-zdaniy/
+33.14,Ремонт электрооборудования,3239,3047,112500184000.00,7745000.0,20046,891,27.5,https://firmkarta.ru/otrasl/33-14-remont-elektricheskogo-oborudovaniya/
+96.04,Фитнес и оздоровительные услуги,3155,2799,56718373000.00,2338000.0,13548,954,30.2,https://firmkarta.ru/otrasl/96-04-deyatelnost-fizkulturno-ozdorovitelnaya/
+43.2,Электромонтажные и сантехнические работы (ОКВЭД 43.2),3142,3003,124279800000.00,6954000.0,17180,1009,32.1,https://firmkarta.ru/otrasl/43-2-proizvodstvo-elektromontazhnykh-sanitarno/
+63.99,Прочие информационные услуги,3116,2524,43137968000.00,1000000.0,6371,882,28.3,https://firmkarta.ru/otrasl/63-99-deyatelnost-informatsionnykh-sluzhb-prochaya-ne/
+46.39,Оптовая торговля продуктами питания,3104,2718,336583278000.00,14823000.0,13391,929,29.9,https://firmkarta.ru/otrasl/46-39-torgovlya-optovaya-nespetsializirovannaya/
+01.41,Молочное животноводство,3097,1473,151147307000.00,17567000.0,32619,727,23.5,https://firmkarta.ru/otrasl/01-41-razvedenie-molochnogo-krupnogo-rogatogo-skota/
+77.11,Аренда легковых автомобилей,3084,2657,123912890000.00,4928000.0,7290,1127,36.5,https://firmkarta.ru/otrasl/77-11-arenda-i-lizing-legkovykh-avtomobiley-i-legkikh/
+78.10,Кадровые агентства,3074,2106,111885927000.00,2744500.0,25328,1086,35.3,https://firmkarta.ru/otrasl/78-10-deyatelnost-agentstv-po-podboru-personala/
+46.44,Оптовая торговля посудой и бытовой химией,2957,2649,188415976000.00,12956000.0,12350,935,31.6,https://firmkarta.ru/otrasl/46-44-torgovlya-optovaya-izdeliyami-iz-keramiki-i/
+47.1,Торговля в универсальных магазинах (ОКВЭД 47.1),2939,2615,91022094000.00,4972000.0,10658,887,30.2,https://firmkarta.ru/otrasl/47-1-torgovlya-roznichnaya-v-nespetsializirovannykh/
+47.99,Торговля вне магазинов,2923,2463,116203699000.00,4063000.0,7977,922,31.5,https://firmkarta.ru/otrasl/47-99-torgovlya-roznichnaya-prochaya-vne-magazinov/
+46.76,Оптовая торговля прочим сырьем,2909,2608,215834244000.00,17393000.0,9327,738,25.4,https://firmkarta.ru/otrasl/46-76-torgovlya-optovaya-prochimi-promezhutochnymi/
+22.29,Производство пластмассовых изделий,2908,2566,223556897000.00,20314500.0,31989,917,31.5,https://firmkarta.ru/otrasl/22-29-proizvodstvo-prochikh-plastmassovykh-izdeliy/
+47.2,Специализированные продуктовые магазины (ОКВЭД 47.2),2792,2561,96631597000.00,6029000.0,10426,887,31.8,https://firmkarta.ru/otrasl/47-2-torgovlya-roznichnaya-pishchevymi-produktami/
+79.12,Туроператоры,2786,2257,69297199000.00,4282000.0,7934,816,29.3,https://firmkarta.ru/otrasl/79-12-deyatelnost-turoperatorov/
+01.13,Овощеводство,2677,1734,79241914500.00,1862500.0,13372,795,29.7,https://firmkarta.ru/otrasl/01-13-vyrashchivanie-ovoshchey-bakhchevykh/
+52.24,Погрузочно-разгрузочные работы,2665,2341,180844519000.00,14391000.0,24092,877,32.9,https://firmkarta.ru/otrasl/52-24-transportnaya-obrabotka-gruzov/
+43.31,Штукатурные работы,2661,2283,98877861000.00,5025000.0,9734,1172,44.0,https://firmkarta.ru/otrasl/43-31-proizvodstvo-shtukaturnykh-rabot/
+23.63,Производство бетона,2638,2406,333701296000.00,44426500.0,22051,1126,42.7,https://firmkarta.ru/otrasl/23-63-proizvodstvo-tovarnogo-betona/
+46.63,Оптовая торговля спецтехникой,2619,2364,184269649000.00,15706500.0,8984,796,30.4,https://firmkarta.ru/otrasl/46-63-torgovlya-optovaya-mashinami-i-oborudovaniem-dlya/
+46.6,Оптовая торговля оборудованием (ОКВЭД 46.6),2611,2523,230086302000.00,11934000.0,9539,683,26.2,https://firmkarta.ru/otrasl/46-6-torgovlya-optovaya-prochimi-mashinami/
+46.62,Оптовая торговля станками,2609,2398,217705903000.00,15746500.0,9092,751,28.8,https://firmkarta.ru/otrasl/46-62-torgovlya-optovaya-stankami/
+26.51,Производство измерительных приборов,2582,2256,219290853000.00,19060500.0,26382,509,19.7,https://firmkarta.ru/otrasl/26-51-proizvodstvo-instrumentov-i-priborov-dlya/
+82.30,Организация выставок и конференций,2547,2215,135552156000.00,13482000.0,9252,642,25.2,https://firmkarta.ru/otrasl/82-30-deyatelnost-po-organizatsii-konferentsiy-i/
+01.50,Смешанное сельское хозяйство,2541,1330,76093152000.00,1261000.0,13168,743,29.2,https://firmkarta.ru/otrasl/01-50-smeshannoe-selskoe-khozyaystvo/
+49.32,Такси,2520,1793,40291124000.00,702000.0,7313,1035,41.1,https://firmkarta.ru/otrasl/49-32-deyatelnost-legkovogo-taksi-i-arendovannykh/
+86.22,Специальная врачебная практика,2516,2115,59604701000.00,6934000.0,12943,550,21.9,https://firmkarta.ru/otrasl/86-22-spetsialnaya-vrachebnaya-praktika/
+46.66,Оптовая торговля офисной техникой,2426,2292,121676223000.00,9105000.0,7590,582,24.0,https://firmkarta.ru/otrasl/46-66-torgovlya-optovaya-prochey-ofisnoy-tekhnikoy-i/
+46.18,Агенты по продаже отдельных товаров,2420,2188,117462447000.00,6429500.0,6638,695,28.7,https://firmkarta.ru/otrasl/46-18-deyatelnost-agentov-spetsializiruyushchikhsya-na/
+14.13,Пошив верхней одежды,2412,2089,106831933000.00,7586000.0,29102,863,35.8,https://firmkarta.ru/otrasl/14-13-proizvodstvo-prochey-verkhney-odezhdy/
+96.09,Прочие бытовые услуги,2404,1963,27694628000.00,1021000.0,6257,732,30.4,https://firmkarta.ru/otrasl/96-09-predostavlenie-prochikh-personalnykh-uslug-ne/
+81.30,Благоустройство и озеленение,2398,2014,90286824000.00,7813500.0,9184,964,40.2,https://firmkarta.ru/otrasl/81-30-deyatelnost-po-blagoustroystvu-landshafta/
+53.20,Курьерские службы,2376,1862,102436659000.00,10106500.0,11262,754,31.7,https://firmkarta.ru/otrasl/53-20-deyatelnost-pochtovoy-svyazi-prochaya-i/
+93.19,Прочая спортивная деятельность,2371,2064,59572303000.00,1999000.0,7217,687,29.0,https://firmkarta.ru/otrasl/93-19-deyatelnost-v-oblasti-sporta-prochaya/
+93.11,Спортивные объекты,2349,2000,61878164000.00,3832000.0,11491,691,29.4,https://firmkarta.ru/otrasl/93-11-deyatelnost-sportivnykh-obektov/
+46.36,Оптовая торговля кондитерскими изделиями,2348,2111,228801266000.00,14594000.0,10786,714,30.4,https://firmkarta.ru/otrasl/46-36-torgovlya-optovaya-sakharom-shokoladom-i/
+33.13,Ремонт электроники и оптики,2338,2205,95001552000.00,11516000.0,12434,440,18.8,https://firmkarta.ru/otrasl/33-13-remont-elektronnogo-i-opticheskogo-oborudovaniya/
+14.19,Пошив прочей одежды,2285,1987,76164560000.00,6100000.0,19992,870,38.1,https://firmkarta.ru/otrasl/14-19-proizvodstvo-prochey-odezhdy-i-aksessuarov-odezhdy/
+64.20,Холдинговые компании,2277,1865,309102241000.00,535000.0,3620,444,19.5,https://firmkarta.ru/otrasl/64-20-deyatelnost-kholdingovykh-kompaniy/
+46.12,Агенты по продаже топлива и металлов,2262,1978,144547336000.00,8362000.0,6853,731,32.3,https://firmkarta.ru/otrasl/46-12-deyatelnost-agentov-po-optovoy-torgovle-toplivom/
+42.22,Строительство электросетей и связи,2261,2014,160445400000.00,16700500.0,16587,895,39.6,https://firmkarta.ru/otrasl/42-22-stroitelstvo-kommunalnykh-obektov-dlya/
+43.91,Кровельные работы,2259,1983,80105482000.00,7635000.0,7559,945,41.8,https://firmkarta.ru/otrasl/43-91-proizvodstvo-krovelnykh-rabot/
+66.19,Вспомогательные финансовые услуги,2247,1766,41942385000.00,803000.0,5886,646,28.7,https://firmkarta.ru/otrasl/66-19-deyatelnost-vspomogatelnaya-prochaya-v-sfere/
+13.92,Пошив текстильных изделий,2240,1998,74461568000.00,7774500.0,15131,869,38.8,https://firmkarta.ru/otrasl/13-92-proizvodstvo-gotovykh-tekstilnykh-izdeliy-krome/
+11.07,Производство напитков и питьевой воды,2176,1916,97181741000.00,5109500.0,18836,880,40.4,https://firmkarta.ru/otrasl/11-07-proizvodstvo-bezalkogolnykh-napitkov-proizvodstvo/
+10.13,Производство мясных продуктов,2148,1696,215117748000.00,16203500.0,21692,742,34.5,https://firmkarta.ru/otrasl/10-13-proizvodstvo-produktsii-iz-myasa-uboynykh/
+38.11,Сбор и вывоз отходов,2128,1899,131444745000.00,16255000.0,19936,847,39.8,https://firmkarta.ru/otrasl/38-11-sbor-neopasnykh-otkhodov/
+68.3,Операции с недвижимостью (ОКВЭД 68.3),2125,1981,28726232000.00,967000.0,4836,623,29.3,https://firmkarta.ru/otrasl/68-3-operatsii-s-nedvizhimym-imushchestvom-za/
+27.12,Производство распределительной аппаратуры,2112,1938,237756534000.00,27514500.0,22616,665,31.5,https://firmkarta.ru/otrasl/27-12-proizvodstvo-elektricheskoy-raspredelitelnoy-i/
+42.99,Строительство прочих сооружений,2110,1719,109672042000.00,8687000.0,10453,989,46.9,https://firmkarta.ru/otrasl/42-99-stroitelstvo-prochikh-inzhenernykh-sooruzheniy-ne/
+80.20,Системы безопасности,2106,1872,65764139000.00,7124000.0,12870,585,27.8,https://firmkarta.ru/otrasl/80-20-deyatelnost-sistem-obespecheniya-bezopasnosti/
+22.22,Пластиковая упаковка,2067,1877,245231197000.00,36533000.0,26362,696,33.7,https://firmkarta.ru/otrasl/22-22-proizvodstvo-plastmassovykh-izdeliy-dlya/
+46.9,Оптовая торговля без специализации (ОКВЭД 46.9),2019,1912,122019376000.00,7918000.0,7065,617,30.6,https://firmkarta.ru/otrasl/46-9-torgovlya-optovaya-nespetsializirovannaya/
+10.51,Производство молочной продукции,2008,1384,188744746732.00,18439000.0,18938,622,31.0,https://firmkarta.ru/otrasl/10-51-proizvodstvo-moloka-krome-syrogo-i-molochnoy/
+81.21,Общая уборка зданий,1988,1508,61334336000.00,7373000.0,14392,743,37.4,https://firmkarta.ru/otrasl/81-21-deyatelnost-po-obshchey-uborke-zdaniy/
+47.76,"Цветы, семена и зоотовары",1980,1621,48723841000.00,5255000.0,8736,666,33.6,https://firmkarta.ru/otrasl/47-76-torgovlya-roznichnaya-tsvetami-i-drugimi/
+01.70,Охота,1947,1757,3650530000.00,112000.0,3512,624,32.0,https://firmkarta.ru/otrasl/01-70-okhota-otlov-i-otstrel-dikikh-zhivotnykh/
+43.3,Отделочные работы (ОКВЭД 43.3),1942,1831,67235942000.00,3725000.0,7524,760,39.1,https://firmkarta.ru/otrasl/43-3-raboty-stroitelnye-otdelochnye/
+90.01,Исполнительские искусства,1939,1627,87352931000.00,4253000.0,4052,527,27.2,https://firmkarta.ru/otrasl/90-01-deyatelnost-v-oblasti-ispolnitelskikh-iskusstv/
+46.14,Деятельность агентов по оптовой торговле машинами,1936,1732,108399514000.00,7017500.0,5003,557,28.8,https://firmkarta.ru/otrasl/46-14-deyatelnost-agentov-po-optovoy-torgovle-mashinami/
+74.10,Дизайн,1932,1558,24536418000.00,2123500.0,4988,626,32.4,https://firmkarta.ru/otrasl/74-10-deyatelnost-spetsializirovannaya-v-oblasti-dizayna/
+45.19,Продажа грузовиков и автобусов,1920,1698,220315957000.00,21466000.0,6553,628,32.7,https://firmkarta.ru/otrasl/45-19-torgovlya-prochimi-avtotransportnymi-sredstvami/
+46.3,Оптовая торговля продуктами питания (ОКВЭД 46.3),1909,1778,171982679000.00,6413500.0,8234,556,29.1,https://firmkarta.ru/otrasl/46-3-torgovlya-optovaya-pishchevymi-produktami/
+73.20,Маркетинговые исследования,1906,1672,49372752000.00,3011000.0,7051,463,24.3,https://firmkarta.ru/otrasl/73-20-issledovanie-konyunktury-rynka-i-izuchenie/
+43.33,Укладка полов и облицовка стен,1898,1649,62101191000.00,8186000.0,6370,774,40.8,https://firmkarta.ru/otrasl/43-33-raboty-po-ustroystvu-pokrytiy-polov-i-oblitsovke/
+60.10,Радиовещание,1897,1805,29567529000.00,2669000.0,5785,429,22.6,https://firmkarta.ru/otrasl/60-10-deyatelnost-v-oblasti-radioveshchaniya/
+08.11,Добыча камня и известняка,1888,1703,99464295000.00,1621000.0,13939,981,52.0,https://firmkarta.ru/otrasl/08-11-dobycha-dekorativnogo-i-stroitelnogo-kamnya/
+46.1,Агенты по оптовой торговле (ОКВЭД 46.1),1863,1755,70661313000.00,3738000.0,5067,589,31.6,https://firmkarta.ru/otrasl/46-1-torgovlya-optovaya-za-voznagrazhdenie-ili-na/
+32.50,Производство медицинского оборудования,1863,1640,137555590000.00,13441500.0,17938,369,19.8,https://firmkarta.ru/otrasl/32-50-proizvodstvo-meditsinskikh-instrumentov-i/
+79.90,Бронирование и туристические услуги,1835,1552,32129383000.00,1158000.0,5258,509,27.7,https://firmkarta.ru/otrasl/79-90-uslugi-po-bronirovaniyu-prochie-i/
+10.89,Производство прочих продуктов питания,1828,1517,144177902000.00,10903000.0,15401,557,30.5,https://firmkarta.ru/otrasl/10-89-proizvodstvo-prochikh-pishchevykh-produktov-ne/
+23.99,Производство минеральных материалов,1811,1646,210559749000.00,25975000.0,19144,705,38.9,https://firmkarta.ru/otrasl/23-99-proizvodstvo-prochey-nemetallicheskoy-mineralnoy/
+45.1,Торговля автомобилями (ОКВЭД 45.1),1808,1714,108732591000.00,3842000.0,6665,582,32.2,https://firmkarta.ru/otrasl/45-1-torgovlya-avtotransportnymi-sredstvami/
+25.12,Производство металлических дверей и окон,1797,1639,113184273000.00,16827000.0,13692,651,36.2,https://firmkarta.ru/otrasl/25-12-proizvodstvo-metallicheskikh-dverey-i-okon/
+32.99,Производство прочих изделий,1793,1607,89151668000.00,9776000.0,14692,552,30.8,https://firmkarta.ru/otrasl/32-99-proizvodstvo-prochikh-gotovykh-izdeliy-ne/
+36.00,Водоснабжение,1783,1450,50075688000.00,5536500.0,15158,632,35.4,https://firmkarta.ru/otrasl/36-00-zabor-ochistka-i-raspredelenie-vody/
+14.12,Производство спецодежды,1779,1541,91066466000.00,11699000.0,20075,698,39.2,https://firmkarta.ru/otrasl/14-12-proizvodstvo-spetsodezhdy/
+28.99,Производство спецоборудования,1778,1519,159180469000.00,19617000.0,20277,618,34.8,https://firmkarta.ru/otrasl/28-99-proizvodstvo-prochikh-mashin-i-oborudovaniya/
+47.41,Компьютерные магазины,1764,1557,56778426000.00,3307000.0,3744,590,33.4,https://firmkarta.ru/otrasl/47-41-torgovlya-roznichnaya-kompyuterami-periferiynymi/
+23.70,Обработка камня,1755,1586,81662955000.00,8608000.0,12609,671,38.2,https://firmkarta.ru/otrasl/23-70-rezka-obrabotka-i-otdelka-kamnya/
+47.29,Специализированные продуктовые магазины,1751,1432,88517357000.00,5079000.0,7828,586,33.5,https://firmkarta.ru/otrasl/47-29-torgovlya-roznichnaya-prochimi-pishchevymi/
+49.39,Прочие пассажирские перевозки,1749,1567,97388860000.00,16402000.0,19445,629,36.0,https://firmkarta.ru/otrasl/49-39-deyatelnost-prochego-sukhoputnogo-passazhirskogo/
+68.1,Покупка и продажа недвижимости (ОКВЭД 68.1),1719,1594,42088777000.00,1470000.0,2721,506,29.4,https://firmkarta.ru/otrasl/68-1-pokupka-i-prodazha-sobstvennogo-nedvizhimogo/
+86,Здравоохранение (ОКВЭД 86),1704,1634,79836382000.00,10930500.0,20725,412,24.2,https://firmkarta.ru/otrasl/86-deyatelnost-v-oblasti-zdravookhraneniya/
+58.11,Книгоиздание,1704,1545,45961172000.00,3788000.0,6579,461,27.1,https://firmkarta.ru/otrasl/58-11-izdanie-knig/
+01.61,Услуги в растениеводстве,1698,1289,37398021000.00,3687000.0,5961,504,29.7,https://firmkarta.ru/otrasl/01-61-predostavlenie-uslug-v-oblasti-rastenievodstva/
+46.37,Оптовая торговля кофе и чаем,1681,1495,110767080000.00,11305000.0,5880,535,31.8,https://firmkarta.ru/otrasl/46-37-torgovlya-optovaya-kofe-chaem-kakao-i-pryanostyami/
+33.20,Монтаж промышленного оборудования,1650,1462,109452388000.00,13628500.0,13289,573,34.7,https://firmkarta.ru/otrasl/33-20-montazh-promyshlennykh-mashin-i-oborudovaniya/
+52.22,Обслуживание водного транспорта,1637,1362,89619939000.00,6635000.0,8115,307,18.8,https://firmkarta.ru/otrasl/52-22-deyatelnost-vspomogatelnaya-svyazannaya-s-vodnym/
+49.20,Железнодорожные грузоперевозки,1632,1436,126261571000.00,17127000.0,8232,552,33.8,https://firmkarta.ru/otrasl/49-20-deyatelnost-zheleznodorozhnogo-transporta/
+79.1,Турагентства и туроператоры (ОКВЭД 79.1),1625,1540,18393495000.00,1465000.0,3364,403,24.8,https://firmkarta.ru/otrasl/79-1-deyatelnost-turisticheskikh-agentstv-i/
+47.74,Магазины медтехники и ортопедии,1615,1470,65082689000.00,8500000.0,9872,399,24.7,https://firmkarta.ru/otrasl/47-74-torgovlya-roznichnaya-izdeliyami-primenyaemymi-v/
+22.21,Производство пластиковых труб и профилей,1613,1478,186302788000.00,27423500.0,19193,521,32.3,https://firmkarta.ru/otrasl/22-21-proizvodstvo-plastmassovykh-plit-polos-trub-i/
+20.42,Производство косметики,1596,1351,98508920000.00,5555000.0,12666,536,33.6,https://firmkarta.ru/otrasl/20-42-proizvodstvo-parfyumernykh-i-kosmeticheskikh/
+62.0,Разработка программ и IT-услуги (ОКВЭД 62.0),1591,1514,69944486000.00,5694500.0,14253,333,20.9,https://firmkarta.ru/otrasl/62-0-razrabotka-kompyuternogo-programmnogo/
+96.03,Ритуальные услуги,1589,1410,30488619000.00,2871000.0,7721,478,30.1,https://firmkarta.ru/otrasl/96-03-organizatsiya-pokhoron-i-predstavlenie/
+47.75,Магазины косметики,1576,1397,76480355000.00,3670000.0,7179,498,31.6,https://firmkarta.ru/otrasl/47-75-torgovlya-roznichnaya-kosmeticheskimi-i-tovarami/
+28.29,Производство общего оборудования,1572,1425,125828476000.00,16447000.0,14558,505,32.1,https://firmkarta.ru/otrasl/28-29-proizvodstvo-prochikh-mashin-i-oborudovaniya/
+77.40,Аренда интеллектуальной собственности,1567,1389,63744257000.00,3564000.0,7487,351,22.4,https://firmkarta.ru/otrasl/77-40-arenda-intellektualnoy-sobstvennosti-i-podobnoy/
+11.05,Пивоварни,1552,1437,41096533000.00,3580000.0,10143,593,38.2,https://firmkarta.ru/otrasl/11-05-proizvodstvo-piva/
+10.20,Переработка рыбы,1538,1325,155030560000.00,18061000.0,14711,510,33.2,https://firmkarta.ru/otrasl/10-20-pererabotka-i-konservirovanie-ryby-rakoobraznykh/
+55.20,Деятельность по предоставлению мест для краткосрочного проживания,1513,1268,18689259000.00,988500.0,4283,519,34.3,https://firmkarta.ru/otrasl/55-20-deyatelnost-po-predostavleniyu-mest-dlya/
+46.65,Оптовая торговля офисной мебелью,1509,1377,64583914000.00,11598000.0,4743,481,31.9,https://firmkarta.ru/otrasl/46-65-torgovlya-optovaya-ofisnoy-mebelyu/
+73.1,Реклама (ОКВЭД 73.1),1503,1419,29423637000.00,4063000.0,3928,439,29.2,https://firmkarta.ru/otrasl/73-1-deyatelnost-reklamnaya/
+01.1,Выращивание однолетних культур (ОКВЭД 01.1),1474,1011,49689980000.00,2403000.0,9109,440,29.9,https://firmkarta.ru/otrasl/01-1-vyrashchivanie-odnoletnikh-kultur/
+10.11,Переработка и консервирование мяса,1456,908,131800645000.00,18508500.0,8225,413,28.4,https://firmkarta.ru/otrasl/10-11-pererabotka-i-konservirovanie-myasa/
+75.00,Деятельность ветеринарная,1447,1271,38290817000.00,6119000.0,9768,339,23.4,https://firmkarta.ru/otrasl/75-00-deyatelnost-veterinarnaya/
+96.01,Стирка и химическая чистка текстильных и меховых изделий,1441,1307,65924771000.00,10403000.0,12877,403,28.0,https://firmkarta.ru/otrasl/96-01-stirka-i-khimicheskaya-chistka-tekstilnykh-i/
+63.12,Деятельность web-порталов,1428,975,21467355000.00,357000.0,3899,386,27.0,https://firmkarta.ru/otrasl/63-12-deyatelnost-web-portalov/
+46.17,Деятельность агентов по оптовой торговле пищевыми продуктами,1418,1262,95480390000.00,6174000.0,6486,454,32.0,https://firmkarta.ru/otrasl/46-17-deyatelnost-agentov-po-optovoy-torgovle/
+28.25,Производство промышленного холодильного и вентиляционного оборудования,1417,1297,148283891000.00,24919000.0,16592,502,35.4,https://firmkarta.ru/otrasl/28-25-proizvodstvo-promyshlennogo-kholodilnogo-i/
+55.90,Деятельность по предоставлению прочих мест для временного проживания,1415,1296,34682663000.00,2599000.0,7162,471,33.3,https://firmkarta.ru/otrasl/55-90-deyatelnost-po-predostavleniyu-prochikh-mest-dlya/
+82.11,Деятельность административно-хозяйственная комплексная по обеспечению работы организации,1400,1168,66358644000.00,6161500.0,14165,431,30.8,https://firmkarta.ru/otrasl/82-11-deyatelnost-administrativno-khozyaystvennaya/
+46.15,Деятельность агентов по оптовой торговле мебелью,1399,1261,99896600000.00,8486000.0,4567,421,30.1,https://firmkarta.ru/otrasl/46-15-deyatelnost-agentov-po-optovoy-torgovle-mebelyu/
+43.34,Производство малярных и стекольных работ,1399,1199,48371113000.00,7145000.0,4895,519,37.1,https://firmkarta.ru/otrasl/43-34-proizvodstvo-malyarnykh-i-stekolnykh-rabot/
+27.90,Производство прочего электрического оборудования,1397,1240,118986163000.00,17994500.0,14950,446,31.9,https://firmkarta.ru/otrasl/27-90-proizvodstvo-prochego-elektricheskogo/
+03.22,Рыбоводство пресноводное,1397,1015,29186561000.00,159000.0,5016,428,30.6,https://firmkarta.ru/otrasl/03-22-rybovodstvo-presnovodnoe/
+20.41,Производство мыла и моющих,1393,1224,82686539000.00,7261000.0,8939,515,37.0,https://firmkarta.ru/otrasl/20-41-proizvodstvo-myla-i-moyushchikh-chistyashchikh-i/
+20.59,Производство прочих химических продуктов,1389,1237,120860062000.00,17537000.0,10589,416,29.9,https://firmkarta.ru/otrasl/20-59-proizvodstvo-prochikh-khimicheskikh-produktov-ne/
+37.00,Сбор и обработка сточных вод,1377,1271,52192105000.00,9482000.0,11054,479,34.8,https://firmkarta.ru/otrasl/37-00-sbor-i-obrabotka-stochnykh-vod/
+77.12,Аренда и лизинг грузовых транспортных средств,1376,1221,49311539000.00,7550000.0,3943,513,37.3,https://firmkarta.ru/otrasl/77-12-arenda-i-lizing-gruzovykh-transportnykh-sredstv/
+93.13,Деятельность фитнес-центров,1339,1198,75971541000.00,17077000.0,12955,342,25.5,https://firmkarta.ru/otrasl/93-13-deyatelnost-fitnes-tsentrov/
+20.30,Производство красок,1307,1197,123634042000.00,16669000.0,11008,417,31.9,https://firmkarta.ru/otrasl/20-30-proizvodstvo-krasok-lakov-i-analogichnykh/
+84.25,Деятельность по обеспечению безопасности в чрезвычайных ситуациях,1306,1205,35990950000.00,8185000.0,9244,379,29.0,https://firmkarta.ru/otrasl/84-25-deyatelnost-po-obespecheniyu-bezopasnosti-v/
+09.10,Предоставление услуг в области добычи нефти и природного газа,1290,1168,108176839000.00,7440500.0,16104,559,43.3,https://firmkarta.ru/otrasl/09-10-predostavlenie-uslug-v-oblasti-dobychi-nefti-i/
+31.0,Производство мебели (ОКВЭД 31.0),1287,1221,32677816000.00,5432000.0,8245,461,35.8,https://firmkarta.ru/otrasl/31-0-proizvodstvo-mebeli/
+18.1,Деятельность полиграфическая и предоставление услуг в этой области (ОКВЭД 18.1),1263,1217,37219885000.00,6376000.0,6570,356,28.2,https://firmkarta.ru/otrasl/18-1-deyatelnost-poligraficheskaya-i-predostavlenie/
+35.12,Передача электроэнергии и технологическое присоединение к распределительным электросетям,1258,1186,79661288000.00,5726000.0,9751,390,31.0,https://firmkarta.ru/otrasl/35-12-peredacha-elektroenergii-i-tekhnologicheskoe/
+93.12,Деятельность спортивных клубов,1245,1020,17725969000.00,1398000.0,3254,394,31.6,https://firmkarta.ru/otrasl/93-12-deyatelnost-sportivnykh-klubov/
+94.99,Деятельность прочих общественных организаций и некоммерческих организаций,1241,87,371960000.00,171000.0,120,43,3.5,https://firmkarta.ru/otrasl/94-99-deyatelnost-prochikh-obshchestvennykh/
+47.51,Торговля розничная текстильными изделиями в специализированных магазинах,1240,1114,31648805000.00,3940500.0,5846,393,31.7,https://firmkarta.ru/otrasl/47-51-torgovlya-roznichnaya-tekstilnymi-izdeliyami-v/
+47.54,Торговля розничная бытовыми электротоварами в специализированных магазинах,1231,1097,37715971000.00,5727000.0,4726,410,33.3,https://firmkarta.ru/otrasl/47-54-torgovlya-roznichnaya-bytovymi-elektrotovarami-v/
+22.19,Производство прочих резиновых изделий,1218,1070,68456181000.00,15679000.0,9788,363,29.8,https://firmkarta.ru/otrasl/22-19-proizvodstvo-prochikh-rezinovykh-izdeliy/
+31.02,Производство кухонной мебели,1216,1038,30198190000.00,5797000.0,6761,480,39.5,https://firmkarta.ru/otrasl/31-02-proizvodstvo-kukhonnoy-mebeli/
+47.64,Торговля розничная спортивным оборудованием и спортивными товарами в специализированных магазинах,1176,1057,53078055000.00,5477000.0,4468,382,32.5,https://firmkarta.ru/otrasl/47-64-torgovlya-roznichnaya-sportivnym-oborudovaniem-i/
+82.92,Деятельность по упаковыванию товаров,1169,939,61406252000.00,16115000.0,10437,360,30.8,https://firmkarta.ru/otrasl/82-92-deyatelnost-po-upakovyvaniyu-tovarov/
+02.10,Лесоводство и прочая лесохозяйственная деятельность,1155,1024,26361393000.00,2924500.0,4056,494,42.8,https://firmkarta.ru/otrasl/02-10-lesovodstvo-i-prochaya-lesokhozyaystvennaya/
+66.22,Деятельность страховых агентов и брокеров,1141,991,28670456000.00,4724000.0,3842,254,22.3,https://firmkarta.ru/otrasl/66-22-deyatelnost-strakhovykh-agentov-i-brokerov/
+46.11,Деятельность агентов по оптовой торговле сельскохозяйственным сырьем,1139,916,52605711000.00,1881000.0,2077,386,33.9,https://firmkarta.ru/otrasl/46-11-deyatelnost-agentov-po-optovoy-torgovle/
+10.39,Прочие виды переработки и консервирования фруктов и овощей,1062,799,86232348000.00,13794000.0,8721,368,34.7,https://firmkarta.ru/otrasl/10-39-prochie-vidy-pererabotki-i-konservirovaniya/
+16.24,Производство деревянной тары,1059,920,45967889000.00,13951000.0,5501,456,43.1,https://firmkarta.ru/otrasl/16-24-proizvodstvo-derevyannoy-tary/
+63.91,Деятельность информационных агентств,1051,925,22403963000.00,2225000.0,4502,327,31.1,https://firmkarta.ru/otrasl/63-91-deyatelnost-informatsionnykh-agentstv/
+58.14,Издание журналов и периодических изданий,1051,962,22635322000.00,4224500.0,4274,276,26.3,https://firmkarta.ru/otrasl/58-14-izdanie-zhurnalov-i-periodicheskikh-izdaniy/
+45.2,Ремонт и обслуживание автомобилей (ОКВЭД 45.2),1034,958,21794439000.00,2817500.0,3986,321,31.0,https://firmkarta.ru/otrasl/45-2-tekhnicheskoe-obsluzhivanie-i-remont/
+10.61,Производство продуктов мукомольной и крупяной промышленности,1032,890,111721105000.00,17926000.0,10297,317,30.7,https://firmkarta.ru/otrasl/10-61-proizvodstvo-produktov-mukomolnoy-i-krupyanoy/
+47.77,Торговля розничная часами и ювелирными изделиями в специализированных магазинах,1022,917,45834189000.00,7246000.0,6475,309,30.2,https://firmkarta.ru/otrasl/47-77-torgovlya-roznichnaya-chasami-i-yuvelirnymi/
+74.20,Деятельность в области фотографии,1014,850,8095053000.00,903500.0,2323,335,33.0,https://firmkarta.ru/otrasl/74-20-deyatelnost-v-oblasti-fotografii/
+95.12,Ремонт коммуникационного оборудования,1013,937,25274037000.00,4943000.0,4450,267,26.4,https://firmkarta.ru/otrasl/95-12-remont-kommunikatsionnogo-oborudovaniya/
+28.22,Производство подъемно-транспортного оборудования,1001,904,90119851000.00,21555000.0,11160,383,38.3,https://firmkarta.ru/otrasl/28-22-proizvodstvo-podemno-transportnogo-oborudovaniya/
+27.40,Производство электрических ламп и осветительного оборудования,999,900,65909429000.00,13813000.0,9416,384,38.4,https://firmkarta.ru/otrasl/27-40-proizvodstvo-elektricheskikh-lamp-i-osvetitelnogo/
+47.43,Торговля розничная аудио-и видеотехникой в специализированных магазинах,997,909,24295455000.00,4143000.0,2865,292,29.3,https://firmkarta.ru/otrasl/47-43-torgovlya-roznichnaya-audio-i-videotekhnikoy-v/
+33.15,Ремонт и техническое обслуживание судов и лодок,994,887,42510745000.00,11310000.0,7616,263,26.5,https://firmkarta.ru/otrasl/33-15-remont-i-tekhnicheskoe-obsluzhivanie-sudov-i-lodok/
+03.11,Рыболовство морское,991,822,55736654000.00,1544500.0,5809,320,32.3,https://firmkarta.ru/otrasl/03-11-rybolovstvo-morskoe/
+21.20,Производство лекарственных препаратов и материалов,988,876,94319130000.00,9121500.0,10608,259,26.2,https://firmkarta.ru/otrasl/21-20-proizvodstvo-lekarstvennykh-preparatov-i/
+10.91,Производство готовых кормов для животных,973,770,78762636000.00,6196000.0,6401,290,29.8,https://firmkarta.ru/otrasl/10-91-proizvodstvo-gotovykh-kormov-dlya-zhivotnykh/
+88.91,Предоставление услуг по дневному уходу за детьми,972,864,28848743000.00,2941500.0,4742,312,32.1,https://firmkarta.ru/otrasl/88-91-predostavlenie-uslug-po-dnevnomu-ukhodu-za-detmi/
+78.30,Деятельность по подбору персонала прочая,972,744,24210156000.00,3441000.0,6308,339,34.9,https://firmkarta.ru/otrasl/78-30-deyatelnost-po-podboru-personala-prochaya/
+16.29,Производство прочих деревянных изделий,966,855,23065463000.00,3849000.0,4844,408,42.2,https://firmkarta.ru/otrasl/16-29-proizvodstvo-prochikh-derevyannykh-izdeliy/
+47.5,Торговля розничная прочими бытовыми изделиями в специализированных магазинах (ОКВЭД 47.5),956,905,21129856000.00,3251000.0,3183,316,33.1,https://firmkarta.ru/otrasl/47-5-torgovlya-roznichnaya-prochimi-bytovymi/
+38.1,Сбор отходов (ОКВЭД 38.1),938,899,67543157000.00,21142000.0,10035,358,38.2,https://firmkarta.ru/otrasl/38-1-sbor-otkhodov/
+01.49,Разведение прочих животных,933,519,8650312000.00,130000.0,2722,240,25.7,https://firmkarta.ru/otrasl/01-49-razvedenie-prochikh-zhivotnykh/
+95.22,Ремонт бытовых приборов,932,847,14435060000.00,3229000.0,3340,248,26.6,https://firmkarta.ru/otrasl/95-22-remont-bytovykh-priborov-domashnego-i-sadovogo/
+62.03,Деятельность по управлению компьютерным оборудованием,931,817,38913693000.00,6563000.0,6254,244,26.2,https://firmkarta.ru/otrasl/62-03-deyatelnost-po-upravleniyu-kompyuternym/
+58,Деятельность издательская (ОКВЭД 58),927,849,13380807000.00,2409000.0,2501,279,30.1,https://firmkarta.ru/otrasl/58-deyatelnost-izdatelskaya/
+74.30,Деятельность по письменному и устному переводу,924,853,9998383000.00,2107000.0,3143,231,25.0,https://firmkarta.ru/otrasl/74-30-deyatelnost-po-pismennomu-i-ustnomu-perevodu/
+38.21,Обработка и утилизация неопасных отходов,923,810,44893282000.00,6560500.0,5952,389,42.1,https://firmkarta.ru/otrasl/38-21-obrabotka-i-utilizatsiya-neopasnykh-otkhodov/
+25.1,Производство строительных металлических конструкций и изделий (ОКВЭД 25.1),920,877,52713954000.00,11483000.0,6948,345,37.5,https://firmkarta.ru/otrasl/25-1-proizvodstvo-stroitelnykh-metallicheskikh/
+10.72,Производство сухарей,917,820,75660208000.00,18463500.0,12243,315,34.4,https://firmkarta.ru/otrasl/10-72-proizvodstvo-sukharey-pechenya-i-prochikh/
+17.21,Производство гофрированной бумаги и картона,912,852,93779489000.00,32207500.0,12619,305,33.4,https://firmkarta.ru/otrasl/17-21-proizvodstvo-gofrirovannoy-bumagi-i-kartona/
+47.7,Торговля розничная прочими товарами в специализированных магазинах (ОКВЭД 47.7),893,820,23553568000.00,4591500.0,3209,258,28.9,https://firmkarta.ru/otrasl/47-7-torgovlya-roznichnaya-prochimi-tovarami-v/
+01.25,Выращивание прочих плодовых деревьев,892,514,15887798000.00,1329000.0,3054,249,27.9,https://firmkarta.ru/otrasl/01-25-vyrashchivanie-prochikh-plodovykh-derevev/
+46.22,Торговля оптовая цветами и растениями,876,718,88348817000.00,16276000.0,3855,281,32.1,https://firmkarta.ru/otrasl/46-22-torgovlya-optovaya-tsvetami-i-rasteniyami/
+10.41,Производство масел и жиров,876,749,115248688000.00,10041000.0,6913,329,37.6,https://firmkarta.ru/otrasl/10-41-proizvodstvo-masel-i-zhirov/
+35.11,Производство электроэнергии,871,756,119770608000.00,4133500.0,5586,306,35.1,https://firmkarta.ru/otrasl/35-11-proizvodstvo-elektroenergii/
+42.91,Строительство водных сооружений,868,753,36714666000.00,5175000.0,4562,367,42.3,https://firmkarta.ru/otrasl/42-91-stroitelstvo-vodnykh-sooruzheniy/
+28.92,Производство машин и оборудования для добычи полезных ископаемых и строительства,867,806,87542337000.00,21257500.0,11373,352,40.6,https://firmkarta.ru/otrasl/28-92-proizvodstvo-mashin-i-oborudovaniya-dlya-dobychi/
+72.11,Научные исследования и разработки в области биотехнологии,856,597,13601425000.00,84000.0,1960,244,28.5,https://firmkarta.ru/otrasl/72-11-nauchnye-issledovaniya-i-razrabotki-v-oblasti/
+01.19,Выращивание прочих однолетних культур,850,562,25030066000.00,1470000.0,4578,204,24.0,https://firmkarta.ru/otrasl/01-19-vyrashchivanie-prochikh-odnoletnikh-kultur/
+90.04,Деятельность учреждений культуры и искусства,837,722,25851175000.00,3378000.0,3131,230,27.5,https://firmkarta.ru/otrasl/90-04-deyatelnost-uchrezhdeniy-kultury-i-iskusstva/
+72.20,Научные исследования и разработки в области общественных и гуманитарных наук,829,725,9509523000.00,1893000.0,2321,217,26.2,https://firmkarta.ru/otrasl/72-20-nauchnye-issledovaniya-i-razrabotki-v-oblasti/
+10.85,Производство готовых пищевых продуктов и блюд,814,661,66566031000.00,14329000.0,9891,295,36.2,https://firmkarta.ru/otrasl/10-85-proizvodstvo-gotovykh-pishchevykh-produktov-i/
+46.7,Торговля оптовая специализированная прочая (ОКВЭД 46.7),814,774,51671560000.00,8235000.0,2739,240,29.5,https://firmkarta.ru/otrasl/46-7-torgovlya-optovaya-spetsializirovannaya-prochaya/
+49.3,Деятельность прочего сухопутного пассажирского транспорта (ОКВЭД 49.3),811,758,41449405000.00,7265500.0,6400,302,37.2,https://firmkarta.ru/otrasl/49-3-deyatelnost-prochego-sukhoputnogo-passazhirskogo/
+25.50,Ковка,810,721,51003216000.00,11466000.0,6508,265,32.7,https://firmkarta.ru/otrasl/25-50-kovka-pressovanie-shtampovka-i-profilirovanie/
+26.30,Производство коммуникационного оборудования,799,646,71989101000.00,23160000.0,7295,174,21.8,https://firmkarta.ru/otrasl/26-30-proizvodstvo-kommunikatsionnogo-oborudovaniya/
+29.32,Производство прочих комплектующих и принадлежностей для автотранспортных средств,799,668,65650696000.00,22481500.0,10418,223,27.9,https://firmkarta.ru/otrasl/29-32-proizvodstvo-prochikh-komplektuyushchikh-i/
+03.12,Рыболовство пресноводное,798,581,10589916000.00,625000.0,2606,232,29.1,https://firmkarta.ru/otrasl/03-12-rybolovstvo-presnovodnoe/
+32.12,Производство ювелирных изделий и аналогичных изделий,786,712,50092932000.00,5965000.0,7613,277,35.2,https://firmkarta.ru/otrasl/32-12-proizvodstvo-yuvelirnykh-izdeliy-i-analogichnykh/
+64.91,Деятельность по финансовой аренде (лизингу/сублизингу),784,686,47542548000.00,12725000.0,1695,195,24.9,https://firmkarta.ru/otrasl/64-91-deyatelnost-po-finansovoy-arende-lizingu/
+47.21,Торговля розничная фруктами и овощами в специализированных магазинах,764,523,20582923000.00,2716000.0,1472,249,32.6,https://firmkarta.ru/otrasl/47-21-torgovlya-roznichnaya-fruktami-i-ovoshchami-v/
+47.24,Торговля розничная хлебом и хлебобулочными изделиями и кондитерскими изделиями в специализированных магазинах,764,627,27358058000.00,6091000.0,4872,280,36.6,https://firmkarta.ru/otrasl/47-24-torgovlya-roznichnaya-khlebom-i-khlebobulochnymi/
+45.40,Торговля мотоциклами,754,601,50142535000.00,11908000.0,2563,185,24.5,https://firmkarta.ru/otrasl/45-40-torgovlya-mototsiklami-ikh-detalyami-uzlami-i/
+47.22,Торговля розничная мясом и мясными продуктами в специализированных магазинах,752,601,40549094000.00,5346000.0,4748,276,36.7,https://firmkarta.ru/otrasl/47-22-torgovlya-roznichnaya-myasom-i-myasnymi/
+52.23,Деятельность вспомогательная,751,680,49791421000.00,8672000.0,6186,186,24.8,https://firmkarta.ru/otrasl/52-23-deyatelnost-vspomogatelnaya-svyazannaya-s/
+82.91,Деятельность агентств по сбору платежей и бюро кредитной информации,750,655,64762743000.00,10937000.0,4694,156,20.8,https://firmkarta.ru/otrasl/82-91-deyatelnost-agentstv-po-sboru-platezhey-i-byuro/
+26.20,Производство компьютеров и периферийного оборудования,750,636,62848501000.00,12133000.0,4467,184,24.5,https://firmkarta.ru/otrasl/26-20-proizvodstvo-kompyuterov-i-periferiynogo/
+47.9,Торговля розничная вне магазинов (ОКВЭД 47.9),749,702,14495269000.00,2342500.0,1657,251,33.5,https://firmkarta.ru/otrasl/47-9-torgovlya-roznichnaya-vne-magazinov-palatok-rynkov/
+28.30,Производство машин и оборудования для сельского и лесного хозяйства,745,657,53516110000.00,15061000.0,8557,289,38.8,https://firmkarta.ru/otrasl/28-30-proizvodstvo-mashin-i-oborudovaniya-dlya-selskogo/
+01.47,Разведение сельскохозяйственной птицы,725,504,46547280000.00,2392500.0,6175,245,33.8,https://firmkarta.ru/otrasl/01-47-razvedenie-selskokhozyaystvennoy-ptitsy/
+38.22,Обработка и утилизация опасных отходов,724,662,51649260000.00,12767000.0,6273,285,39.4,https://firmkarta.ru/otrasl/38-22-obrabotka-i-utilizatsiya-opasnykh-otkhodov/
+29.10,Производство автотранспортных средств,719,631,85716526000.00,18623000.0,8514,295,41.0,https://firmkarta.ru/otrasl/29-10-proizvodstvo-avtotransportnykh-sredstv/
+27.11,Производство электродвигателей,713,624,67847865000.00,15566500.0,7262,246,34.5,https://firmkarta.ru/otrasl/27-11-proizvodstvo-elektrodvigateley-elektrogeneratorov/
+60.20,Деятельность в области телевизионного вещания,706,664,33966094000.00,8879000.0,5311,149,21.1,https://firmkarta.ru/otrasl/60-20-deyatelnost-v-oblasti-televizionnogo-veshchaniya/
+30.30,Производство летательных аппаратов,703,506,33743416000.00,991500.0,3163,240,34.1,https://firmkarta.ru/otrasl/30-30-proizvodstvo-letatelnykh-apparatov-vklyuchaya/
+72.1,Научные исследования и разработки в области естественных и технических наук (ОКВЭД 72.1),697,652,19755995000.00,1552000.0,3023,208,29.8,https://firmkarta.ru/otrasl/72-1-nauchnye-issledovaniya-i-razrabotki-v-oblasti/
+58.13,Издание газет,693,653,10083758000.00,3571000.0,3284,192,27.7,https://firmkarta.ru/otrasl/58-13-izdanie-gazet/
+10.82,Производство какао,692,601,67886952000.00,14309000.0,8732,242,35.0,https://firmkarta.ru/otrasl/10-82-proizvodstvo-kakao-shokolada-i-sakharistykh/
+56.1,Рестораны и доставка еды (ОКВЭД 56.1),687,647,28331487000.00,9351000.0,5764,223,32.5,https://firmkarta.ru/otrasl/56-1-deyatelnost-restoranov-i-uslugi-po-dostavke/
+55.1,Гостиницы (ОКВЭД 55.1),682,661,28352098000.00,8760000.0,6137,209,30.6,https://firmkarta.ru/otrasl/55-1-deyatelnost-gostinits-i-prochikh-mest-dlya/
+28.12,Производство гидравлического и пневматического силового оборудования,678,606,60336386000.00,20809500.0,7575,242,35.7,https://firmkarta.ru/otrasl/28-12-proizvodstvo-gidravlicheskogo-i-pnevmaticheskogo/
+47.72,Торговля розничная обувью и изделиями из кожи в специализированных магазинах,674,600,28681526000.00,7020000.0,5622,213,31.6,https://firmkarta.ru/otrasl/47-72-torgovlya-roznichnaya-obuvyu-i-izdeliyami-iz/
+25.93,Производство изделий из проволоки,674,614,55028507000.00,21313000.0,7563,231,34.3,https://firmkarta.ru/otrasl/25-93-proizvodstvo-izdeliy-iz-provoloki-tsepey-i-pruzhin/
+30.11,Строительство кораблей,669,571,29459890000.00,6251000.0,5750,240,35.9,https://firmkarta.ru/otrasl/30-11-stroitelstvo-korabley-sudov-i-plavuchikh/
+01.42,Разведение прочих пород крупного рогатого скота и буйволов,667,280,10873572000.00,3800500.0,2090,129,19.3,https://firmkarta.ru/otrasl/01-42-razvedenie-prochikh-porod-krupnogo-rogatogo-skota/
+50.20,Деятельность морского грузового транспорта,652,563,106174468000.00,20938000.0,6429,187,28.7,https://firmkarta.ru/otrasl/50-20-deyatelnost-morskogo-gruzovogo-transporta/
+59.14,Деятельность в области демонстрации кинофильмов,648,605,43753539000.00,29479000.0,5871,137,21.1,https://firmkarta.ru/otrasl/59-14-deyatelnost-v-oblasti-demonstratsii-kinofilmov/
+28.93,Производство машин и оборудования для производства пищевых продуктов,639,587,59442149000.00,26075000.0,8403,201,31.5,https://firmkarta.ru/otrasl/28-93-proizvodstvo-mashin-i-oborudovaniya-dlya/
+25.73,Производство инструмента,631,564,49031721000.00,22403000.0,6937,176,27.9,https://firmkarta.ru/otrasl/25-73-proizvodstvo-instrumenta/
+20.14,Производство прочих основных органических химических веществ,631,547,57501127000.00,8377000.0,4084,225,35.7,https://firmkarta.ru/otrasl/20-14-proizvodstvo-prochikh-osnovnykh-organicheskikh/
+47.79,Торговля розничная бывшими в употреблении товарами в магазинах,630,495,7533785000.00,1338000.0,1604,184,29.2,https://firmkarta.ru/otrasl/47-79-torgovlya-roznichnaya-byvshimi-v-upotreblenii/
+42.12,Строительство железных дорог и метро,621,573,51623470000.00,20892000.0,6138,261,42.0,https://firmkarta.ru/otrasl/42-12-stroitelstvo-zheleznykh-dorog-i-metro/
+10.83,Производство чая и кофе,620,525,57437452000.00,13867000.0,4523,192,31.0,https://firmkarta.ru/otrasl/10-83-proizvodstvo-chaya-i-kofe/
+47.53,Торговля розничная коврами,616,558,14448650000.00,8169000.0,2230,207,33.6,https://firmkarta.ru/otrasl/47-53-torgovlya-roznichnaya-kovrami-kovrovymi/
+95.29,Ремонт прочих предметов личного потребления и бытовых товаров,609,537,4586401000.00,1423000.0,1776,204,33.5,https://firmkarta.ru/otrasl/95-29-remont-prochikh-predmetov-lichnogo-potrebleniya-i/
+47.62,Торговля розничная газетами и канцелярскими товарами в специализированных магазинах,603,549,12700709000.00,4394000.0,3468,194,32.2,https://firmkarta.ru/otrasl/47-62-torgovlya-roznichnaya-gazetami-i-kantselyarskimi/
+28.14,Производство арматуры трубопроводной (арматуры),600,548,82954924000.00,40566500.0,8542,181,30.2,https://firmkarta.ru/otrasl/28-14-proizvodstvo-armatury-truboprovodnoy-armatury/
+46.35,Торговля оптовая табачными изделиями,598,489,61533259000.00,11031000.0,2236,181,30.3,https://firmkarta.ru/otrasl/46-35-torgovlya-optovaya-tabachnymi-izdeliyami/
+38.12,Сбор опасных отходов,592,539,34828747000.00,13952000.0,4969,216,36.5,https://firmkarta.ru/otrasl/38-12-sbor-opasnykh-otkhodov/
+26.60,Производство облучающего и электротерапевтического оборудования,590,556,37448923000.00,7438500.0,5070,105,17.8,https://firmkarta.ru/otrasl/26-60-proizvodstvo-obluchayushchego-i/
+47.61,Торговля розничная книгами в специализированных магазинах,581,522,13922615000.00,4732000.0,3547,181,31.2,https://firmkarta.ru/otrasl/47-61-torgovlya-roznichnaya-knigami-v/
+95.1,Ремонт компьютеров и коммуникационного оборудования (ОКВЭД 95.1),574,537,6117350000.00,2049000.0,1377,159,27.7,https://firmkarta.ru/otrasl/95-1-remont-kompyuterov-i-kommunikatsionnogo/
+02.40,Предоставление услуг в области лесоводства и лесозаготовок,573,503,20654195000.00,5920000.0,2420,235,41.0,https://firmkarta.ru/otrasl/02-40-predostavlenie-uslug-v-oblasti-lesovodstva-i/
+35.14,Торговля электроэнергией,572,525,94528016000.00,41543000.0,1735,128,22.4,https://firmkarta.ru/otrasl/35-14-torgovlya-elektroenergiey/
+26.11,Производство элементов электронной аппаратуры,568,435,30279020000.00,8437000.0,3765,140,24.6,https://firmkarta.ru/otrasl/26-11-proizvodstvo-elementov-elektronnoy-apparatury/
+28.41,Производство металлообрабатывающего оборудования,566,511,32231987000.00,15140000.0,3953,234,41.3,https://firmkarta.ru/otrasl/28-41-proizvodstvo-metalloobrabatyvayushchego/
+20.15,Производство удобрений и азотных соединений,561,470,22516378000.00,1762500.0,3070,198,35.3,https://firmkarta.ru/otrasl/20-15-proizvodstvo-udobreniy-i-azotnykh-soedineniy/
+23.32,Производство кирпича,559,488,28103852000.00,2817500.0,8086,263,47.0,https://firmkarta.ru/otrasl/23-32-proizvodstvo-kirpicha-cherepitsy-i-prochikh/
+46.16,Деятельность агентов по оптовой торговле текстильными изделиями,557,493,21652896000.00,5678000.0,2169,175,31.4,https://firmkarta.ru/otrasl/46-16-deyatelnost-agentov-po-optovoy-torgovle/
+50.40,Деятельность внутреннего водного грузового транспорта,552,512,59739360000.00,29895500.0,7956,213,38.6,https://firmkarta.ru/otrasl/50-40-deyatelnost-vnutrennego-vodnogo-gruzovogo/
+15.20,Производство обуви,552,495,32614179000.00,12819000.0,8867,201,36.4,https://firmkarta.ru/otrasl/15-20-proizvodstvo-obuvi/
+78.20,Деятельность агентств по временному трудоустройству,551,441,28255726000.00,6230000.0,9756,213,38.7,https://firmkarta.ru/otrasl/78-20-deyatelnost-agentstv-po-vremennomu-trudoustroystvu/
+93.2,Деятельность в области отдыха и развлечений (ОКВЭД 93.2),551,515,13211116000.00,1895000.0,1277,157,28.5,https://firmkarta.ru/otrasl/93-2-deyatelnost-v-oblasti-otdykha-i-razvlecheniy/
+17.29,Производство прочих изделий из бумаги и картона,548,510,75485014000.00,39886000.0,8868,165,30.1,https://firmkarta.ru/otrasl/17-29-proizvodstvo-prochikh-izdeliy-iz-bumagi-i-kartona/
+20.16,Производство пластмасс и синтетических смол в первичных формах,547,493,59225694000.00,23684000.0,4483,167,30.5,https://firmkarta.ru/otrasl/20-16-proizvodstvo-plastmass-i-sinteticheskikh-smol-v/
+32.40,Производство игр и игрушек,546,470,28584166000.00,7043500.0,4914,197,36.1,https://firmkarta.ru/otrasl/32-40-proizvodstvo-igr-i-igrushek/
+85.30,Обучение профессиональное,543,470,5329017000.00,2700500.0,1661,163,30.0,https://firmkarta.ru/otrasl/85-30-obuchenie-professionalnoe/
+14.14,Производство нательного белья,538,461,29783537000.00,16265000.0,6980,185,34.4,https://firmkarta.ru/otrasl/14-14-proizvodstvo-natelnogo-belya/
+47.42,Торговля розничная телекоммуникационным оборудованием,536,414,19773885000.00,6830000.0,4138,174,32.5,https://firmkarta.ru/otrasl/47-42-torgovlya-roznichnaya-telekommunikatsionnym/
+01.21,Выращивание винограда,534,272,9493098000.00,822000.0,2081,123,23.0,https://firmkarta.ru/otrasl/01-21-vyrashchivanie-vinograda/
+32.30,Производство спортивных товаров,534,463,21184688000.00,9794000.0,3763,193,36.1,https://firmkarta.ru/otrasl/32-30-proizvodstvo-sportivnykh-tovarov/
+93.21,Деятельность парков культуры и отдыха и тематических парков,529,464,19310205000.00,5002000.0,3516,201,38.0,https://firmkarta.ru/otrasl/93-21-deyatelnost-parkov-kultury-i-otdykha-i/
+77.21,Прокат и аренда товаров для отдыха и спортивных товаров,524,444,5881288000.00,757500.0,823,181,34.5,https://firmkarta.ru/otrasl/77-21-prokat-i-arenda-tovarov-dlya-otdykha-i/
+59.20,Деятельность в области звукозаписи и издания музыкальных произведений,519,405,21493961000.00,6939000.0,948,111,21.4,https://firmkarta.ru/otrasl/59-20-deyatelnost-v-oblasti-zvukozapisi-i-izdaniya/
+01.45,Разведение овец и коз,517,199,3293739000.00,70000.0,792,125,24.2,https://firmkarta.ru/otrasl/01-45-razvedenie-ovets-i-koz/
+22.2,Производство изделий из пластмасс (ОКВЭД 22.2),516,495,36039183361.00,12997000.0,5077,157,30.4,https://firmkarta.ru/otrasl/22-2-proizvodstvo-izdeliy-iz-plastmass/
+30.20,Производство железнодорожных локомотивов и подвижного состава,515,466,37098191000.00,21594500.0,5706,190,36.9,https://firmkarta.ru/otrasl/30-20-proizvodstvo-zheleznodorozhnykh-lokomotivov-i/
+46.48,Торговля оптовая часами и ювелирными изделиями,515,466,29617524000.00,7909000.0,1643,145,28.2,https://firmkarta.ru/otrasl/46-48-torgovlya-optovaya-chasami-i-yuvelirnymi/
+23.12,Формирование и обработка листового стекла,509,472,44471145000.00,18944000.0,6229,163,32.0,https://firmkarta.ru/otrasl/23-12-formirovanie-i-obrabotka-listovogo-stekla/
+55.30,Деятельность по предоставлению мест для временного проживания в кемпингах,509,432,3101551000.00,,826,208,40.9,https://firmkarta.ru/otrasl/55-30-deyatelnost-po-predostavleniyu-mest-dlya/
+66.21,Оценка рисков и ущерба,508,469,7488756000.00,1746000.0,1399,142,28.0,https://firmkarta.ru/otrasl/66-21-otsenka-riskov-i-ushcherba/
+42.13,Строительство мостов и тоннелей,505,453,54508938000.00,32144000.0,6813,238,47.1,https://firmkarta.ru/otrasl/42-13-stroitelstvo-mostov-i-tonneley/
+25.29,Производство прочих металлических цистерн,497,450,55683344000.00,31079500.0,6984,219,44.1,https://firmkarta.ru/otrasl/25-29-proizvodstvo-prochikh-metallicheskikh-tsistern/
+29.20,Производство кузовов для автотранспортных средств,496,441,47739480000.00,11119000.0,5035,184,37.1,https://firmkarta.ru/otrasl/29-20-proizvodstvo-kuzovov-dlya-avtotransportnykh/
+52.2,Деятельность транспортная вспомогательная (ОКВЭД 52.2),495,105,3833724000.00,3397000.0,524,31,6.3,https://firmkarta.ru/otrasl/52-2-deyatelnost-transportnaya-vspomogatelnaya/
+64.19,Денежное посредничество прочее,492,213,6502020000.00,217000.0,791,116,23.6,https://firmkarta.ru/otrasl/64-19-denezhnoe-posrednichestvo-prochee/
+95.21,Ремонт электронной бытовой техники,491,435,4572370000.00,2199000.0,1479,159,32.4,https://firmkarta.ru/otrasl/95-21-remont-elektronnoy-bytovoy-tekhniki/
+01.24,Выращивание семечковых и косточковых культур,489,321,18462781000.00,8107000.0,3145,144,29.4,https://firmkarta.ru/otrasl/01-24-vyrashchivanie-semechkovykh-i-kostochkovykh-kultur/
+43.13,Разведочное бурение,470,408,25340611000.00,5038000.0,3266,200,42.6,https://firmkarta.ru/otrasl/43-13-razvedochnoe-burenie/
+50.30,Деятельность внутреннего водного пассажирского транспорта,454,407,13647092000.00,3177000.0,3022,153,33.7,https://firmkarta.ru/otrasl/50-30-deyatelnost-vnutrennego-vodnogo-passazhirskogo/
+20.13,Производство прочих основных неорганических химических веществ,454,398,36158941000.00,14131500.0,3468,152,33.5,https://firmkarta.ru/otrasl/20-13-proizvodstvo-prochikh-osnovnykh-neorganicheskikh/
+23.64,Производство сухих бетонных смесей,452,405,40031681000.00,15031000.0,3872,179,39.6,https://firmkarta.ru/otrasl/23-64-proizvodstvo-sukhikh-betonnykh-smesey/
+23.19,Производство и обработка прочих стеклянных изделий,449,406,22288387000.00,7549500.0,3826,152,33.9,https://firmkarta.ru/otrasl/23-19-proizvodstvo-i-obrabotka-prochikh-steklyannykh/
+82.20,Деятельность центров обработки телефонных вызовов,440,375,14980199000.00,14298000.0,6637,126,28.6,https://firmkarta.ru/otrasl/82-20-deyatelnost-tsentrov-obrabotki-telefonnykh-vyzovov/
+66.30,Деятельность по управлению фондами,438,194,6367352000.00,310000.0,942,68,15.5,https://firmkarta.ru/otrasl/66-30-deyatelnost-po-upravleniyu-fondami/
+90.03,Деятельность в области художественного творчества,438,372,7334654000.00,846000.0,1082,131,29.9,https://firmkarta.ru/otrasl/90-03-deyatelnost-v-oblasti-khudozhestvennogo/
+24.33,Производство профилей с помощью холодной штамповки или гибки,425,390,56793470000.00,32468500.0,4028,134,31.5,https://firmkarta.ru/otrasl/24-33-proizvodstvo-profiley-s-pomoshchyu-kholodnoy/
+20.11,Производство промышленных газов,424,399,31667597000.00,21661000.0,5090,109,25.7,https://firmkarta.ru/otrasl/20-11-proizvodstvo-promyshlennykh-gazov/
+16.21,Производство шпона,424,370,32361565000.00,13830500.0,4957,202,47.6,https://firmkarta.ru/otrasl/16-21-proizvodstvo-shpona-fanery-derevyannykh-plit-i/
+13.99,Производство прочих текстильных изделий,422,367,21393614000.00,10761000.0,3858,134,31.8,https://firmkarta.ru/otrasl/13-99-proizvodstvo-prochikh-tekstilnykh-izdeliy-ne/
+23.69,Производство прочих изделий из гипса,420,382,21282016000.00,5987500.0,2808,191,45.5,https://firmkarta.ru/otrasl/23-69-proizvodstvo-prochikh-izdeliy-iz-gipsa-betona-ili/
+88.10,Предоставление социальных услуг без обеспечения проживания престарелым и инвалидам,420,378,6724786000.00,1222000.0,2211,120,28.6,https://firmkarta.ru/otrasl/88-10-predostavlenie-sotsialnykh-uslug-bez/
+09.90,Предоставление услуг в других областях добычи полезных ископаемых,403,338,20699128000.00,1322500.0,3511,171,42.4,https://firmkarta.ru/otrasl/09-90-predostavlenie-uslug-v-drugikh-oblastyakh-dobychi/
+61.1,Проводная связь и интернет (ОКВЭД 61.1),401,382,21895774000.00,9178500.0,2598,102,25.4,https://firmkarta.ru/otrasl/61-1-deyatelnost-v-oblasti-svyazi-na-baze-provodnykh/
+64.9,Деятельность по предоставлению прочих финансовых услуг (ОКВЭД 64.9),400,297,8840512000.00,237000.0,416,135,33.8,https://firmkarta.ru/otrasl/64-9-deyatelnost-po-predostavleniyu-prochikh/
+01.4,Животноводство (ОКВЭД 01.4),400,221,8028778000.00,696000.0,1642,140,35.0,https://firmkarta.ru/otrasl/01-4-zhivotnovodstvo/
+13.95,Производство нетканых текстильных материалов и изделий из них,399,356,31780077000.00,21208000.0,3868,123,30.8,https://firmkarta.ru/otrasl/13-95-proizvodstvo-netkanykh-tekstilnykh-materialov-i/
+17.22,Производство бумажных изделий хозяйственно-бытового и санитарно-гигиенического назначения,396,367,39122477000.00,19902000.0,4725,159,40.2,https://firmkarta.ru/otrasl/17-22-proizvodstvo-bumazhnykh-izdeliy-khozyaystvenno/
+01.43,Разведение лошадей и прочих животных семейства лошадиных отряда непарнокопытных,394,193,1840074000.00,448000.0,685,107,27.2,https://firmkarta.ru/otrasl/01-43-razvedenie-loshadey-i-prochikh-zhivotnykh/
+25.94,Производство крепежных изделий,392,345,24310665000.00,20081000.0,3793,151,38.5,https://firmkarta.ru/otrasl/25-94-proizvodstvo-krepezhnykh-izdeliy/
+28.21,Производство печей,391,360,27178223000.00,14281000.0,3705,132,33.8,https://firmkarta.ru/otrasl/28-21-proizvodstvo-pechey-termokamer-i-pechnykh-gorelok/
+24.10,"Производство чугуна, стали и ферросплавов",389,339,41132803000.00,11239000.0,3968,169,43.4,https://firmkarta.ru/otrasl/24-10-proizvodstvo-chuguna-stali-i-ferrosplavov/
+25.21,Производство радиаторов и котлов центрального отопления,388,356,29991551000.00,18639500.0,4567,146,37.6,https://firmkarta.ru/otrasl/25-21-proizvodstvo-radiatorov-i-kotlov-tsentralnogo/
+77.29,Прокат и аренда прочих предметов личного пользования и хозяйственно-бытового назначения,382,332,6841864000.00,2954500.0,934,102,26.7,https://firmkarta.ru/otrasl/77-29-prokat-i-arenda-prochikh-predmetov-lichnogo/
+19.20,Производство нефтепродуктов,374,316,33737986000.00,510500.0,1798,201,53.7,https://firmkarta.ru/otrasl/19-20-proizvodstvo-nefteproduktov/
+18.13,Изготовление печатных форм и подготовительная деятельность,372,337,7656841000.00,4438000.0,1493,111,29.8,https://firmkarta.ru/otrasl/18-13-izgotovlenie-pechatnykh-form-i-podgotovitelnaya/
+03.1,Рыболовство (ОКВЭД 03.1),370,320,8524665000.00,80000.0,1111,156,42.2,https://firmkarta.ru/otrasl/03-1-rybolovstvo/
+10.92,Производство готовых кормов для непродуктивных животных,367,299,19547706903.00,7236000.0,2512,116,31.6,https://firmkarta.ru/otrasl/10-92-proizvodstvo-gotovykh-kormov-dlya-neproduktivnykh/
+23.6,Производство изделий из бетона (ОКВЭД 23.6),364,329,18589310000.00,4033000.0,2048,153,42.0,https://firmkarta.ru/otrasl/23-6-proizvodstvo-izdeliy-iz-betona-tsementa-i-gipsa/
+15.12,Производство чемоданов,363,325,10652355000.00,10498000.0,3323,98,27.0,https://firmkarta.ru/otrasl/15-12-proizvodstvo-chemodanov-damskikh-sumok-i/
+08.99,Добыча прочих полезных ископаемых,360,313,6223953000.00,,1328,163,45.3,https://firmkarta.ru/otrasl/08-99-dobycha-prochikh-poleznykh-iskopaemykh-ne/
+58.19,Виды издательской деятельности прочие,356,320,5710737000.00,3502000.0,1182,111,31.2,https://firmkarta.ru/otrasl/58-19-vidy-izdatelskoy-deyatelnosti-prochie/
+56.21,Деятельность предприятий общественного питания по обслуживанию торжественных мероприятий,356,273,12666776000.00,6888000.0,1530,116,32.6,https://firmkarta.ru/otrasl/56-21-deyatelnost-predpriyatiy-obshchestvennogo/
+59.1,Производство кинофильмов (ОКВЭД 59.1),352,330,14891450000.00,1680500.0,648,93,26.4,https://firmkarta.ru/otrasl/59-1-proizvodstvo-kinofilmov-videofilmov-i/
+93.1,Деятельность в области спорта (ОКВЭД 93.1),348,317,6972982000.00,1296000.0,1133,101,29.0,https://firmkarta.ru/otrasl/93-1-deyatelnost-v-oblasti-sporta/
+80,Деятельность по обеспечению безопасности и проведению расследований (ОКВЭД 80),346,334,12301530000.00,16326500.0,7110,100,28.9,https://firmkarta.ru/otrasl/80-deyatelnost-po-obespecheniyu-bezopasnosti-i/
+47.89,Торговля розничная в нестационарных торговых объектах и на рынках прочими товарами,344,176,2648703000.00,2714000.0,500,97,28.2,https://firmkarta.ru/otrasl/47-89-torgovlya-roznichnaya-v-nestatsionarnykh/
+01.62,Предоставление услуг в области животноводства,340,174,3978259000.00,3562000.0,993,58,17.1,https://firmkarta.ru/otrasl/01-62-predostavlenie-uslug-v-oblasti-zhivotnovodstva/
+47.65,Торговля розничная играми и игрушками в специализированных магазинах,337,292,5948791000.00,1547500.0,1048,127,37.7,https://firmkarta.ru/otrasl/47-65-torgovlya-roznichnaya-igrami-i-igrushkami-v/
+27.32,Производство прочих проводов и кабелей для электронного и электрического оборудования,337,298,49101272000.00,43269000.0,4303,106,31.5,https://firmkarta.ru/otrasl/27-32-proizvodstvo-prochikh-provodov-i-kabeley-dlya/
+87.90,Деятельность по уходу с обеспечением проживания прочая,333,279,6412686000.00,2905000.0,1830,93,27.9,https://firmkarta.ru/otrasl/87-90-deyatelnost-po-ukhodu-s-obespecheniem/
+05.10,Добыча и обогащение угля и антрацита,331,299,17049046000.00,12000.0,3156,159,48.0,https://firmkarta.ru/otrasl/05-10-dobycha-i-obogashchenie-uglya-i-antratsita/
+24.20,Производство стальных труб,331,298,39610587000.00,30412000.0,4075,135,40.8,https://firmkarta.ru/otrasl/24-20-proizvodstvo-stalnykh-trub-polykh-profiley-i/
+28.13,Производство прочих насосов и компрессоров,330,299,35202560000.00,28021000.0,3704,106,32.1,https://firmkarta.ru/otrasl/28-13-proizvodstvo-prochikh-nasosov-i-kompressorov/
+33.19,Ремонт прочего оборудования,330,254,13072514000.00,7505000.0,4325,132,40.0,https://firmkarta.ru/otrasl/33-19-remont-prochego-oborudovaniya/
+16.1,Лесопиление (ОКВЭД 16.1),328,309,4546298000.00,1269000.0,1424,144,43.9,https://firmkarta.ru/otrasl/16-1-raspilovka-i-stroganie-drevesiny/
+03.21,Рыбоводство морское,328,289,5682321000.00,464000.0,916,119,36.3,https://firmkarta.ru/otrasl/03-21-rybovodstvo-morskoe/
+66.12,Деятельность брокерская по сделкам с ценными бумагами и товарами,325,216,41468677000.00,46000.0,311,60,18.5,https://firmkarta.ru/otrasl/66-12-deyatelnost-brokerskaya-po-sdelkam-s-tsennymi/
+61.20,Деятельность в области связи на базе беспроводных технологий,322,289,10659340000.00,5035000.0,1062,80,24.8,https://firmkarta.ru/otrasl/61-20-deyatelnost-v-oblasti-svyazi-na-baze/
+29.31,Производство электрического и электронного оборудования для автотранспортных средств,314,280,14899430000.00,9997500.0,2594,108,34.4,https://firmkarta.ru/otrasl/29-31-proizvodstvo-elektricheskogo-i-elektronnogo/
+06.10,Добыча нефти и нефтяного (попутного) газа,313,272,14165094000.00,,1486,143,45.7,https://firmkarta.ru/otrasl/06-10-dobycha-nefti-i-neftyanogo-poputnogo-gaza/
+33.11,Ремонт металлоизделий,310,281,19118542000.00,15519000.0,3669,114,36.8,https://firmkarta.ru/otrasl/33-11-remont-metalloizdeliy/
+35.22,Распределение газообразного топлива по газораспределительным сетям,310,226,11288118000.00,11019500.0,3227,77,24.8,https://firmkarta.ru/otrasl/35-22-raspredelenie-gazoobraznogo-topliva-po/
+71.2,Испытания и сертификация (ОКВЭД 71.2),308,292,8879383000.00,9897000.0,1650,78,25.3,https://firmkarta.ru/otrasl/71-2-tekhnicheskie-ispytaniya-issledovaniya-analiz-i/
+01.5,Смешанное сельское хозяйство (ОКВЭД 01.5),306,164,5246055000.00,1313000.0,1262,94,30.7,https://firmkarta.ru/otrasl/01-5-smeshannoe-selskoe-khozyaystvo/
+23.20,Производство огнеупорных изделий,304,270,24623877000.00,16833500.0,2366,128,42.1,https://firmkarta.ru/otrasl/23-20-proizvodstvo-ogneupornykh-izdeliy/
+28.49,Производство прочих станков,299,270,12562197000.00,9076000.0,2559,117,39.1,https://firmkarta.ru/otrasl/28-49-proizvodstvo-prochikh-stankov/
+01.30,Выращивание рассады,298,228,7980000000.00,6216500.0,2073,83,27.9,https://firmkarta.ru/otrasl/01-30-vyrashchivanie-rassady/
+10.84,Производство приправ и пряностей,298,266,39293154000.00,26396000.0,4147,84,28.2,https://firmkarta.ru/otrasl/10-84-proizvodstvo-priprav-i-pryanostey/
+03.2,Рыбоводство (ОКВЭД 03.2),295,262,6183339000.00,541000.0,1295,108,36.6,https://firmkarta.ru/otrasl/03-2-rybovodstvo/
+18.11,Печатание газет,294,278,8272256000.00,8806500.0,2145,86,29.3,https://firmkarta.ru/otrasl/18-11-pechatanie-gazet/
+25.9,Производство прочих готовых металлических изделий (ОКВЭД 25.9),292,280,20786971000.00,11512000.0,2976,106,36.3,https://firmkarta.ru/otrasl/25-9-proizvodstvo-prochikh-gotovykh-metallicheskikh/
+88.99,Предоставление прочих социальных услуг без обеспечения проживания,292,239,2205051000.00,636000.0,927,81,27.7,https://firmkarta.ru/otrasl/88-99-predostavlenie-prochikh-sotsialnykh-uslug-bez/
+70.21,Деятельность в сфере связей с общественностью,292,228,12464661000.00,3558500.0,1045,61,20.9,https://firmkarta.ru/otrasl/70-21-deyatelnost-v-sfere-svyazey-s-obshchestvennostyu/
+51.10,Деятельность пассажирского воздушного транспорта,288,251,32396147000.00,9717000.0,1974,93,32.3,https://firmkarta.ru/otrasl/51-10-deyatelnost-passazhirskogo-vozdushnogo-transporta/
+46.24,Торговля оптовая шкурами и кожей,287,257,11171560000.00,12619000.0,553,70,24.4,https://firmkarta.ru/otrasl/46-24-torgovlya-optovaya-shkurami-i-kozhey/
+33.17,Ремонт и техническое обслуживание прочих транспортных средств и оборудования,286,248,12203123000.00,5971500.0,1715,112,39.2,https://firmkarta.ru/otrasl/33-17-remont-i-tekhnicheskoe-obsluzhivanie-prochikh/
+14.39,Производство прочих вязаных и трикотажных изделий,283,242,7616983000.00,7051500.0,2257,124,43.8,https://firmkarta.ru/otrasl/14-39-proizvodstvo-prochikh-vyazanykh-i-trikotazhnykh/
+30.12,Строительство прогулочных и спортивных судов,279,240,10510639000.00,9173500.0,2228,96,34.4,https://firmkarta.ru/otrasl/30-12-stroitelstvo-progulochnykh-i-sportivnykh-sudov/
+90.0,Деятельность творческая (ОКВЭД 90.0),276,260,10730080000.00,2116000.0,676,81,29.3,https://firmkarta.ru/otrasl/90-0-deyatelnost-tvorcheskaya-deyatelnost-v-oblasti/
+90.02,Деятельность вспомогательная,273,220,14851540000.00,10435000.0,856,67,24.5,https://firmkarta.ru/otrasl/90-02-deyatelnost-vspomogatelnaya-svyazannaya-s/
+47.26,Торговля розничная табачными изделиями в специализированных магазинах,272,170,10134238000.00,5762000.0,760,87,32.0,https://firmkarta.ru/otrasl/47-26-torgovlya-roznichnaya-tabachnymi-izdeliyami-v/
+47.23,Торговля розничная рыбой,271,210,8623043000.00,1702500.0,751,107,39.5,https://firmkarta.ru/otrasl/47-23-torgovlya-roznichnaya-ryboy-rakoobraznymi-i/
+02.30,Сбор и заготовка пищевых лесных ресурсов,266,199,3459127000.00,23000.0,323,91,34.2,https://firmkarta.ru/otrasl/02-30-sbor-i-zagotovka-pishchevykh-lesnykh-resursov/
+01.63,Деятельность сельскохозяйственная после сбора урожая,266,126,6214656000.00,3625500.0,618,52,19.5,https://firmkarta.ru/otrasl/01-63-deyatelnost-selskokhozyaystvennaya-posle-sbora/
+28.15,Производство подшипников,263,236,13180379000.00,15542500.0,2071,89,33.8,https://firmkarta.ru/otrasl/28-15-proizvodstvo-podshipnikov-zubchatykh-peredach/
+87.30,Деятельность по уходу за престарелыми и инвалидами с обеспечением проживания,257,201,5604510000.00,6113000.0,1784,78,30.4,https://firmkarta.ru/otrasl/87-30-deyatelnost-po-ukhodu-za-prestarelymi-i/
+26.12,Производство электронных печатных плат,252,220,12857465000.00,13461000.0,1980,55,21.8,https://firmkarta.ru/otrasl/26-12-proizvodstvo-elektronnykh-pechatnykh-plat/
+91.02,Деятельность музеев,250,229,4492487000.00,1350000.0,939,79,31.6,https://firmkarta.ru/otrasl/91-02-deyatelnost-muzeev/
+53.10,Деятельность почтовой связи общего пользования,247,226,8445641000.00,10458000.0,1467,67,27.1,https://firmkarta.ru/otrasl/53-10-deyatelnost-pochtovoy-svyazi-obshchego-polzovaniya/
+27.51,Производство бытовых электрических приборов,247,216,12814866000.00,11282000.0,2260,82,33.2,https://firmkarta.ru/otrasl/27-51-proizvodstvo-bytovykh-elektricheskikh-priborov/
+08.1,"Добыча камня, песка и глины (ОКВЭД 08.1)",244,231,7150143000.00,2805000.0,1108,114,46.7,https://firmkarta.ru/otrasl/08-1-dobycha-kamnya-peska-i-gliny/
+77.33,Аренда и лизинг офисных машин и оборудования,244,213,5466209000.00,1825000.0,374,63,25.8,https://firmkarta.ru/otrasl/77-33-arenda-i-lizing-ofisnykh-mashin-i-oborudovaniya/
+46.2,Торговля оптовая сельскохозяйственным сырьем и живыми животными (ОКВЭД 46.2),242,179,12663473000.00,3920000.0,529,68,28.1,https://firmkarta.ru/otrasl/46-2-torgovlya-optovaya-selskokhozyaystvennym-syrem-i/
+33.16,Ремонт и техническое обслуживание летательных аппаратов,239,200,22049478000.00,11447500.0,2269,64,26.8,https://firmkarta.ru/otrasl/33-16-remont-i-tekhnicheskoe-obsluzhivanie-letatelnykh/
+13.20,Производство текстильных тканей,239,202,22078151000.00,18320000.0,3243,82,34.3,https://firmkarta.ru/otrasl/13-20-proizvodstvo-tekstilnykh-tkaney/
+95.23,Ремонт обуви и прочих изделий из кожи,237,215,997409000.00,787000.0,573,76,32.1,https://firmkarta.ru/otrasl/95-23-remont-obuvi-i-prochikh-izdeliy-iz-kozhi/
+10.86,Производство детского питания и диетических пищевых продуктов,236,193,16409144000.00,11942000.0,1747,92,39.0,https://firmkarta.ru/otrasl/10-86-proizvodstvo-detskogo-pitaniya-i-dieticheskikh/
+50.10,Деятельность морского пассажирского транспорта,235,221,6334609000.00,1384000.0,1079,83,35.3,https://firmkarta.ru/otrasl/50-10-deyatelnost-morskogo-passazhirskogo-transporta/
+35.13,Распределение электроэнергии,229,197,10795834000.00,6547000.0,1101,56,24.5,https://firmkarta.ru/otrasl/35-13-raspredelenie-elektroenergii/
+20.20,Производство пестицидов и прочих агрохимических продуктов,227,203,19666585000.00,13614000.0,1861,60,26.4,https://firmkarta.ru/otrasl/20-20-proizvodstvo-pestitsidov-i-prochikh/
+26.40,Производство бытовой электроники,225,196,19843225000.00,10141500.0,2117,62,27.6,https://firmkarta.ru/otrasl/26-40-proizvodstvo-bytovoy-elektroniki/
+10.32,Производство соковой продукции из фруктов и овощей,223,181,14048922000.00,8334000.0,1856,89,39.9,https://firmkarta.ru/otrasl/10-32-proizvodstvo-sokovoy-produktsii-iz-fruktov-i/
+58.29,Издание прочих программных продуктов,221,170,7987208000.00,1672500.0,1135,59,26.7,https://firmkarta.ru/otrasl/58-29-izdanie-prochikh-programmnykh-produktov/
+59.13,Деятельность по распространению кинофильмов,219,191,19616444000.00,15870000.0,604,34,15.5,https://firmkarta.ru/otrasl/59-13-deyatelnost-po-rasprostraneniyu-kinofilmov/
+08.92,Добыча и агломерация торфа,213,174,3215585000.00,20500.0,799,96,45.1,https://firmkarta.ru/otrasl/08-92-dobycha-i-aglomeratsiya-torfa/
+85.11,Образование дошкольное,211,186,1518103000.00,585500.0,889,74,35.1,https://firmkarta.ru/otrasl/85-11-obrazovanie-doshkolnoe/
+13.30,Отделка тканей и текстильных изделий,206,176,8071286000.00,9249000.0,1288,77,37.4,https://firmkarta.ru/otrasl/13-30-otdelka-tkaney-i-tekstilnykh-izdeliy/
+24.51,Литье чугуна,206,186,16197443000.00,25862500.0,3364,96,46.6,https://firmkarta.ru/otrasl/24-51-lite-chuguna/
+51.21,Деятельность грузового воздушного транспорта,205,179,14555527000.00,4618000.0,947,73,35.6,https://firmkarta.ru/otrasl/51-21-deyatelnost-gruzovogo-vozdushnogo-transporta/
+91.01,Деятельность библиотек и архивов,204,186,1951445000.00,1475500.0,478,52,25.5,https://firmkarta.ru/otrasl/91-01-deyatelnost-bibliotek-i-arkhivov/
+14.31,Производство вязаных и трикотажных чулочно-носочных изделий,203,187,9305546000.00,13117000.0,2077,89,43.8,https://firmkarta.ru/otrasl/14-31-proizvodstvo-vyazanykh-i-trikotazhnykh-chulochno/
+46.23,Торговля оптовая живыми животными,202,157,15047191000.00,3658000.0,412,56,27.7,https://firmkarta.ru/otrasl/46-23-torgovlya-optovaya-zhivymi-zhivotnymi/
+25.30,Производство паровых котлов,198,189,25598588000.00,41885000.0,2859,70,35.4,https://firmkarta.ru/otrasl/25-30-proizvodstvo-parovykh-kotlov-krome-kotlov/
+61.90,Деятельность в области телекоммуникаций прочая,197,177,5910587000.00,5411000.0,644,57,28.9,https://firmkarta.ru/otrasl/61-90-deyatelnost-v-oblasti-telekommunikatsiy-prochaya/
+47.81,Торговля розничная в нестационарных торговых объектах и на рынках пищевыми продуктами,195,146,9385353000.00,1289500.0,1548,69,35.4,https://firmkarta.ru/otrasl/47-81-torgovlya-roznichnaya-v-nestatsionarnykh/
+21.10,Производство фармацевтических субстанций,195,176,12806292000.00,2890500.0,1526,43,22.1,https://firmkarta.ru/otrasl/21-10-proizvodstvo-farmatsevticheskikh-substantsiy/
+28.11,Производство двигателей и турбин,195,169,12376965000.00,11272000.0,1419,81,41.5,https://firmkarta.ru/otrasl/28-11-proizvodstvo-dvigateley-i-turbin-krome/
+46.64,Торговля оптовая машинами и оборудованием для текстильного,194,182,6820354000.00,10034000.0,595,53,27.3,https://firmkarta.ru/otrasl/46-64-torgovlya-optovaya-mashinami-i-oborudovaniem-dlya/
+31.03,Производство матрасов,192,177,18063550000.00,28453000.0,2638,72,37.5,https://firmkarta.ru/otrasl/31-03-proizvodstvo-matrasov/
+01.46,Разведение свиней,192,150,20504493000.00,1397000.0,2617,79,41.1,https://firmkarta.ru/otrasl/01-46-razvedenie-sviney/
+17.12,Производство бумаги и картона,185,168,22811202000.00,20129000.0,3082,75,40.5,https://firmkarta.ru/otrasl/17-12-proizvodstvo-bumagi-i-kartona/
+77.31,Аренда и лизинг сельскохозяйственных машин и оборудования,179,156,3372888000.00,3085000.0,346,56,31.3,https://firmkarta.ru/otrasl/77-31-arenda-i-lizing-selskokhozyaystvennykh-mashin-i/
+28.1,Производство машин и оборудования общего назначения (ОКВЭД 28.1),179,168,13535669000.00,15193000.0,1804,63,35.2,https://firmkarta.ru/otrasl/28-1-proizvodstvo-mashin-i-oborudovaniya-obshchego/
+26.70,Производство оптических приборов,177,150,11957527000.00,9763500.0,1146,31,17.5,https://firmkarta.ru/otrasl/26-70-proizvodstvo-opticheskikh-priborov-foto-i/
+13.94,Производство канатов,176,158,10169521000.00,22449500.0,1877,48,27.3,https://firmkarta.ru/otrasl/13-94-proizvodstvo-kanatov-verevok-shpagata-i-setey/
+94.11,Деятельность предпринимательских членских некоммерческих организаций,172,107,2222275000.00,900000.0,289,43,25.0,https://firmkarta.ru/otrasl/94-11-deyatelnost-predprinimatelskikh-chlenskikh/
+10.8,Производство прочих пищевых продуктов (ОКВЭД 10.8),171,157,13960001000.00,7516000.0,1887,69,40.4,https://firmkarta.ru/otrasl/10-8-proizvodstvo-prochikh-pishchevykh-produktov/
+49.10,Деятельность железнодорожного транспорта,170,160,4750389000.00,3114000.0,648,56,32.9,https://firmkarta.ru/otrasl/49-10-deyatelnost-zheleznodorozhnogo-transporta/
+77.34,Аренда и лизинг водных транспортных средств и оборудования,167,152,9422267000.00,5520500.0,327,39,23.4,https://firmkarta.ru/otrasl/77-34-arenda-i-lizing-vodnykh-transportnykh-sredstv-i/
+66.2,Деятельность вспомогательная в сфере страхования и пенсионного обеспечения (ОКВЭД 66.2),165,149,1576944000.00,1087000.0,301,36,21.8,https://firmkarta.ru/otrasl/66-2-deyatelnost-vspomogatelnaya-v-sfere-strakhovaniya/
+01.7,Охота (ОКВЭД 01.7),165,150,609305000.00,184000.0,303,59,35.8,https://firmkarta.ru/otrasl/01-7-okhota-otlov-i-otstrel-dikikh-zhivotnykh/
+39.00,Предоставление услуг в области ликвидации последствий загрязнений и прочих услуг,164,146,7415629000.00,1209500.0,845,67,40.9,https://firmkarta.ru/otrasl/39-00-predostavlenie-uslug-v-oblasti-likvidatsii/
+18.14,Деятельность брошюровочно-переплетная и отделочная и сопутствующие услуги,163,149,3771466000.00,4328000.0,745,48,29.4,https://firmkarta.ru/otrasl/18-14-deyatelnost-broshyurovochno-perepletnaya-i/
+64.30,Деятельность инвестиционных фондов и аналогичных финансовых организаций,163,123,1851283000.00,,132,67,41.1,https://firmkarta.ru/otrasl/64-30-deyatelnost-investitsionnykh-fondov-i/
+95.25,Ремонт часов и ювелирных изделий,159,146,2005371000.00,816000.0,600,38,23.9,https://firmkarta.ru/otrasl/95-25-remont-chasov-i-yuvelirnykh-izdeliy/
+10.73,Производство макаронных изделий кускуса и аналогичных мучных изделий,158,140,11672108000.00,6212500.0,1903,48,30.4,https://firmkarta.ru/otrasl/10-73-proizvodstvo-makaronnykh-izdeliy-kuskusa-i/
+01.29,Выращивание прочих многолетних культур,156,104,3478256000.00,1001000.0,542,47,30.1,https://firmkarta.ru/otrasl/01-29-vyrashchivanie-prochikh-mnogoletnikh-kultur/
+96.0,Деятельность по предоставлению прочих персональных услуг (ОКВЭД 96.0),153,140,1108726000.00,1518000.0,387,52,34.0,https://firmkarta.ru/otrasl/96-0-deyatelnost-po-predostavleniyu-prochikh/
+95.2,Ремонт предметов личного потребления и хозяйственно-бытового назначения (ОКВЭД 95.2),153,146,1329662000.00,1529000.0,571,49,32.0,https://firmkarta.ru/otrasl/95-2-remont-predmetov-lichnogo-potrebleniya-i/
+20.52,Производство клеев,153,141,14639941000.00,28985000.0,1170,49,32.0,https://firmkarta.ru/otrasl/20-52-proizvodstvo-kleev/
+10.1,Переработка и консервирование мяса и мясной пищевой продукции (ОКВЭД 10.1),153,126,12975782000.00,6623500.0,1648,48,31.4,https://firmkarta.ru/otrasl/10-1-pererabotka-i-konservirovanie-myasa-i-myasnoy/
+24.52,Литье стали,151,134,9059125000.00,19053000.0,2203,70,46.4,https://firmkarta.ru/otrasl/24-52-lite-stali/
+95.24,Ремонт мебели и предметов домашнего обихода,150,119,2432172000.00,2038000.0,393,58,38.7,https://firmkarta.ru/otrasl/95-24-remont-mebeli-i-predmetov-domashnego-obikhoda/
+12.00,Производство табачных изделий,148,127,10869831000.00,2286000.0,1462,51,34.5,https://firmkarta.ru/otrasl/12-00-proizvodstvo-tabachnykh-izdeliy/
+56.3,Бары и подача напитков (ОКВЭД 56.3),147,139,2522687000.00,4970000.0,695,57,38.8,https://firmkarta.ru/otrasl/56-3-podacha-napitkov/
+27.20,Производство электрических аккумуляторов и аккумуляторных батарей,145,121,11935960000.00,7819000.0,1032,40,27.6,https://firmkarta.ru/otrasl/27-20-proizvodstvo-elektricheskikh-akkumulyatorov-i/
+13.10,Подготовка и прядение текстильных волокон,145,131,7690299000.00,7228000.0,1382,59,40.7,https://firmkarta.ru/otrasl/13-10-podgotovka-i-pryadenie-tekstilnykh-volokon/
+78.1,Кадровые агентства (ОКВЭД 78.1),140,129,1073729000.00,1014000.0,579,47,33.6,https://firmkarta.ru/otrasl/78-1-deyatelnost-agentstv-po-podboru-personala/
+10.5,Производство молочной продукции (ОКВЭД 10.5),137,105,15873748000.00,5600000.0,2024,57,41.6,https://firmkarta.ru/otrasl/10-5-proizvodstvo-molochnoy-produktsii/
+02.1,Лесоводство и прочая лесохозяйственная деятельность (ОКВЭД 02.1),136,121,1552861000.00,1406000.0,418,57,41.9,https://firmkarta.ru/otrasl/02-1-lesovodstvo-i-prochaya-lesokhozyaystvennaya/
+24.42,Производство алюминия,135,119,17571437000.00,19161000.0,1370,41,30.4,https://firmkarta.ru/otrasl/24-42-proizvodstvo-alyuminiya/
+10.12,Производство и консервирование мяса птицы,134,82,9976221000.00,26384000.0,994,44,32.8,https://firmkarta.ru/otrasl/10-12-proizvodstvo-i-konservirovanie-myasa-ptitsy/
+77.3,Аренда и лизинг прочих машин и оборудования и материальных средств (ОКВЭД 77.3),134,129,3396155000.00,1980000.0,279,42,31.3,https://firmkarta.ru/otrasl/77-3-arenda-i-lizing-prochikh-mashin-i-oborudovaniya-i/
+58.21,Издание компьютерных игр,132,100,661558000.00,5500.0,235,34,25.8,https://firmkarta.ru/otrasl/58-21-izdanie-kompyuternykh-igr/
+82.19,Деятельность по фотокопированию и подготовке документов и прочая специализированная вспомогательная деятельность по обеспечению деятельности офиса,132,103,2228756000.00,1121000.0,264,28,21.2,https://firmkarta.ru/otrasl/82-19-deyatelnost-po-fotokopirovaniyu-i-podgotovke/
+91.04,Деятельность ботанических садов,131,118,4748402000.00,841000.0,1014,49,37.4,https://firmkarta.ru/otrasl/91-04-deyatelnost-botanicheskikh-sadov-zooparkov/
+14.11,Производство одежды из кожи,128,104,2392540000.00,1347500.0,814,48,37.5,https://firmkarta.ru/otrasl/14-11-proizvodstvo-odezhdy-iz-kozhi/
+14.20,Производство меховых изделий,127,110,3471084000.00,3189000.0,812,45,35.4,https://firmkarta.ru/otrasl/14-20-proizvodstvo-mekhovykh-izdeliy/
+47.8,Торговля розничная в нестационарных торговых объектах и на рынках (ОКВЭД 47.8),125,111,1129699000.00,227000.0,220,49,39.2,https://firmkarta.ru/otrasl/47-8-torgovlya-roznichnaya-v-nestatsionarnykh/
+11.01,"Перегонка, очистка и смешивание спиртов",124,113,18554483000.00,3876000.0,2655,56,45.2,https://firmkarta.ru/otrasl/11-01-peregonka-ochistka-i-smeshivanie-spirtov/
+10.52,Производство мороженого,122,107,14640960000.00,20499000.0,1856,50,41.0,https://firmkarta.ru/otrasl/10-52-proizvodstvo-morozhenogo/
+66.29,Деятельность вспомогательная прочая в сфере страхования и пенсионного обеспечения,120,103,3527446000.00,3230000.0,600,34,28.3,https://firmkarta.ru/otrasl/66-29-deyatelnost-vspomogatelnaya-prochaya-v-sfere/
+11.03,Производство сидра и прочих плодовых вин,119,105,3660851000.00,1905000.0,521,55,46.2,https://firmkarta.ru/otrasl/11-03-proizvodstvo-sidra-i-prochikh-plodovykh-vin/
+28.91,Производство машин и оборудования для металлургии,119,103,9578084000.00,16767000.0,1373,54,45.4,https://firmkarta.ru/otrasl/28-91-proizvodstvo-mashin-i-oborudovaniya-dlya/
+23.31,Производство керамических плит и плиток,118,103,2028253000.00,4886000.0,440,58,49.2,https://firmkarta.ru/otrasl/23-31-proizvodstvo-keramicheskikh-plit-i-plitok/
+24.53,Литье легких металлов,116,97,6443289000.00,14795000.0,1075,41,35.3,https://firmkarta.ru/otrasl/24-53-lite-legkikh-metallov/
+10.31,Переработка и консервирование картофеля,115,84,9921281000.00,6669500.0,1100,32,27.8,https://firmkarta.ru/otrasl/10-31-pererabotka-i-konservirovanie-kartofelya/
+73.12,Представление в средствах массовой информации,112,95,2079704000.00,1179000.0,195,33,29.5,https://firmkarta.ru/otrasl/73-12-predstavlenie-v-sredstvakh-massovoy-informatsii/
+13.96,Производство прочих технических и промышленных текстильных изделий,110,96,6854200000.00,26435000.0,808,37,33.6,https://firmkarta.ru/otrasl/13-96-proizvodstvo-prochikh-tekhnicheskikh-i/
+23.41,Производство хозяйственных и декоративных керамических изделий,110,102,1691743000.00,1774000.0,965,44,40.0,https://firmkarta.ru/otrasl/23-41-proizvodstvo-khozyaystvennykh-i-dekorativnykh/
+47.3,Автозаправочные станции (ОКВЭД 47.3),109,102,2823671000.00,10985000.0,434,37,33.9,https://firmkarta.ru/otrasl/47-3-torgovlya-roznichnaya-motornym-toplivom-v/
+23.62,Производство гипсовых изделий для использования в строительстве,108,96,5591463000.00,4139500.0,515,50,46.3,https://firmkarta.ru/otrasl/23-62-proizvodstvo-gipsovykh-izdeliy-dlya-ispolzovaniya/
+23.65,Производство изделий из хризотилцемента и волокнистого цемента,107,93,3758133000.00,1872000.0,442,48,44.9,https://firmkarta.ru/otrasl/23-65-proizvodstvo-izdeliy-iz-khrizotiltsementa-i/
+55.2,Деятельность по предоставлению мест для краткосрочного проживания (ОКВЭД 55.2),107,100,1252246000.00,703500.0,288,35,32.7,https://firmkarta.ru/otrasl/55-2-deyatelnost-po-predostavleniyu-mest-dlya/
+17.2,Производство изделий из бумаги и картона (ОКВЭД 17.2),107,104,7499483000.00,11638000.0,1182,36,33.6,https://firmkarta.ru/otrasl/17-2-proizvodstvo-izdeliy-iz-bumagi-i-kartona/
+27.33,Производство электроустановочных изделий,106,95,14237114000.00,41266000.0,1752,34,32.1,https://firmkarta.ru/otrasl/27-33-proizvodstvo-elektroustanovochnykh-izdeliy/
+11.02,Производство вина из винограда,106,77,17265825000.00,42685000.0,1571,41,38.7,https://firmkarta.ru/otrasl/11-02-proizvodstvo-vina-iz-vinograda/
+25.40,Производство оружия и боеприпасов,105,76,9105532000.00,9027500.0,763,29,27.6,https://firmkarta.ru/otrasl/25-40-proizvodstvo-oruzhiya-i-boepripasov/
+24.54,Литье прочих цветных металлов,105,93,9177043000.00,26706000.0,974,38,36.2,https://firmkarta.ru/otrasl/24-54-lite-prochikh-tsvetnykh-metallov/
+07.10,Добыча и обогащение железных руд,103,85,1806538000.00,,346,45,43.7,https://firmkarta.ru/otrasl/07-10-dobycha-i-obogashchenie-zheleznykh-rud/
+85.23,Подготовка кадров высшей квалификации,102,95,548233000.00,1043000.0,222,20,19.6,https://firmkarta.ru/otrasl/85-23-podgotovka-kadrov-vysshey-kvalifikatsii/
+22.11,Производство резиновых шин,102,89,3023326000.00,3044000.0,308,37,36.3,https://firmkarta.ru/otrasl/22-11-proizvodstvo-rezinovykh-shin-pokryshek-i-kamer/
+32.13,Производство бижутерии и подобных товаров,101,74,610659000.00,881500.0,206,30,29.7,https://firmkarta.ru/otrasl/32-13-proizvodstvo-bizhuterii-i-podobnykh-tovarov/
+20.12,Производство красителей и пигментов,100,89,9100861000.00,13117000.0,791,28,28.0,https://firmkarta.ru/otrasl/20-12-proizvodstvo-krasiteley-i-pigmentov/
+35.3,Теплоснабжение (ОКВЭД 35.3),96,92,6053388000.00,12101000.0,1084,42,43.8,https://firmkarta.ru/otrasl/35-3-proizvodstvo-peredacha-i-raspredelenie-para-i/
+49.50,Деятельность трубопроводного транспорта,96,82,4068222000.00,5673500.0,737,36,37.5,https://firmkarta.ru/otrasl/49-50-deyatelnost-truboprovodnogo-transporta/
+23.1,Производство стекла и изделий из стекла (ОКВЭД 23.1),96,89,5144086000.00,7341000.0,704,36,37.5,https://firmkarta.ru/otrasl/23-1-proizvodstvo-stekla-i-izdeliy-iz-stekla/
+22.1,Производство резиновых изделий (ОКВЭД 22.1),95,86,5053509000.00,9062000.0,711,31,32.6,https://firmkarta.ru/otrasl/22-1-proizvodstvo-rezinovykh-izdeliy/
+66.11,Управление финансовыми рынками,93,68,517880000.00,152500.0,149,22,23.7,https://firmkarta.ru/otrasl/66-11-upravlenie-finansovymi-rynkami/
+23.91,Производство абразивных изделий,92,76,4664125000.00,15927000.0,799,27,29.3,https://firmkarta.ru/otrasl/23-91-proizvodstvo-abrazivnykh-izdeliy/
+25.92,Производство тары из легких металлов,92,83,14700189000.00,37734000.0,1537,35,38.0,https://firmkarta.ru/otrasl/25-92-proizvodstvo-tary-iz-legkikh-metallov/
+37.0,Сбор и обработка сточных вод (ОКВЭД 37.0),91,87,4607583000.00,8450000.0,637,36,39.6,https://firmkarta.ru/otrasl/37-0-sbor-i-obrabotka-stochnykh-vod/
+25.91,Производство металлических бочек и аналогичных емкостей,91,82,7794159000.00,24209500.0,1086,35,38.5,https://firmkarta.ru/otrasl/25-91-proizvodstvo-metallicheskikh-bochek-i/
+23.51,Производство цемента,89,81,8626266000.00,2500000.0,506,38,42.7,https://firmkarta.ru/otrasl/23-51-proizvodstvo-tsementa/
+23.13,Производство полых стеклянных изделий,89,82,10486920000.00,5253500.0,1270,35,39.3,https://firmkarta.ru/otrasl/23-13-proizvodstvo-polykh-steklyannykh-izdeliy/
+25.72,"Производство замков, петель",88,82,10085202000.00,25482500.0,1370,26,29.5,https://firmkarta.ru/otrasl/25-72-proizvodstvo-zamkov-petel/
+20.60,Производство химических волокон,86,75,3663546000.00,9061000.0,612,28,32.6,https://firmkarta.ru/otrasl/20-60-proizvodstvo-khimicheskikh-volokon/
+59.12,Деятельность монтажно-компоновочная в области производства кинофильмов,85,72,2525328000.00,10845500.0,257,24,28.2,https://firmkarta.ru/otrasl/59-12-deyatelnost-montazhno-komponovochnaya-v-oblasti/
+17.23,Производство бумажных канцелярских принадлежностей,84,71,8182435000.00,11884000.0,1085,35,41.7,https://firmkarta.ru/otrasl/17-23-proizvodstvo-bumazhnykh-kantselyarskikh/
+65.12,"Страхование, кроме страхования жизни",83,44,122084000.00,823500.0,136,21,25.3,https://firmkarta.ru/otrasl/65-12-strakhovanie-krome-strakhovaniya-zhizni/
+77.35,Аренда и лизинг воздушных судов и авиационного оборудования,83,79,6779530000.00,4092000.0,157,14,16.9,https://firmkarta.ru/otrasl/77-35-arenda-i-lizing-vozdushnykh-sudov-i-aviatsionnogo/
+27.9,Производство прочего электрического оборудования (ОКВЭД 27.9),82,75,5708258000.00,15758000.0,873,20,24.4,https://firmkarta.ru/otrasl/27-9-proizvodstvo-prochego-elektricheskogo/
+87.20,Деятельность по оказанию помощи на дому для лиц с ограниченными возможностями развития,80,62,337204000.00,540500.0,145,27,33.8,https://firmkarta.ru/otrasl/87-20-deyatelnost-po-okazaniyu-pomoshchi-na-domu-dlya/
+85.21,Образование профессиональное среднее,80,65,787975000.00,857000.0,151,23,28.8,https://firmkarta.ru/otrasl/85-21-obrazovanie-professionalnoe-srednee/
+01.16,Выращивание волокнистых прядильных культур,80,58,909619000.00,493500.0,295,29,36.3,https://firmkarta.ru/otrasl/01-16-vyrashchivanie-voloknistykh-pryadilnykh-kultur/
+32.5,Производство медицинского оборудования (ОКВЭД 32.5),80,76,7063928000.00,19570000.0,829,25,31.3,https://firmkarta.ru/otrasl/32-5-proizvodstvo-meditsinskikh-instrumentov-i/
+01.28,Выращивание специй,80,59,1337297000.00,126000.0,155,27,33.8,https://firmkarta.ru/otrasl/01-28-vyrashchivanie-spetsiy-pryano-aromaticheskikh/
+28.96,Производство машин и оборудования для переработки пластмасс и резины,79,57,3739225000.00,12629000.0,477,27,34.2,https://firmkarta.ru/otrasl/28-96-proizvodstvo-mashin-i-oborudovaniya-dlya/
+20.4,Производство мыла и моющих (ОКВЭД 20.4),79,74,7502166000.00,15301000.0,1043,22,27.8,https://firmkarta.ru/otrasl/20-4-proizvodstvo-myla-i-moyushchikh-chistyashchikh-i/
+14.3,Производство вязаных и трикотажных изделий одежды (ОКВЭД 14.3),78,67,3211694000.00,9113000.0,879,24,30.8,https://firmkarta.ru/otrasl/14-3-proizvodstvo-vyazanykh-i-trikotazhnykh-izdeliy/
+32.91,Производство метел и щеток,78,74,4858394000.00,20913000.0,935,24,30.8,https://firmkarta.ru/otrasl/32-91-proizvodstvo-metel-i-shchetok/
+10.62,Производство крахмала и крахмалосодержащих продуктов,77,66,8422844000.00,11447000.0,895,18,23.4,https://firmkarta.ru/otrasl/10-62-proizvodstvo-krakhmala-i-krakhmalosoderzhashchikh/
+28.9,Производство прочих машин специального назначения (ОКВЭД 28.9),77,71,5048377000.00,15371000.0,713,30,39.0,https://firmkarta.ru/otrasl/28-9-proizvodstvo-prochikh-mashin-spetsialnogo/
+75.0,Деятельность ветеринарная (ОКВЭД 75.0),76,73,3024298000.00,13468000.0,900,17,22.4,https://firmkarta.ru/otrasl/75-0-deyatelnost-veterinarnaya/
+26.5,Производство контрольно-измерительных и навигационных приборов и аппаратов (ОКВЭД 26.5),76,71,6527380000.00,10448000.0,797,12,15.8,https://firmkarta.ru/otrasl/26-5-proizvodstvo-kontrolno-izmeritelnykh-i/
+23.7,Обработка камня (ОКВЭД 23.7),76,73,1595563000.00,2211000.0,328,31,40.8,https://firmkarta.ru/otrasl/23-7-rezka-obrabotka-i-otdelka-kamnya/
+32.9,Производство изделий (ОКВЭД 32.9),76,75,3307065000.00,7005000.0,462,25,32.9,https://firmkarta.ru/otrasl/32-9-proizvodstvo-izdeliy-ne-vklyuchennykh-v-drugie/
+01.2,Выращивание многолетних культур (ОКВЭД 01.2),74,50,3063840000.00,2895500.0,669,28,37.8,https://firmkarta.ru/otrasl/01-2-vyrashchivanie-mnogoletnikh-kultur/
+15.11,Дубление и выделка кожи,74,64,2528938000.00,10138000.0,484,33,44.6,https://firmkarta.ru/otrasl/15-11-dublenie-i-vydelka-kozhi-vydelka-i-krashenie-mekha/
+28.2,Производство прочих машин и оборудования общего назначения (ОКВЭД 28.2),74,73,6093442000.00,13604000.0,731,27,36.5,https://firmkarta.ru/otrasl/28-2-proizvodstvo-prochikh-mashin-i-oborudovaniya/
+53.1,Деятельность почтовой связи общего пользования (ОКВЭД 53.1),73,71,1345086000.00,5464000.0,330,25,34.2,https://firmkarta.ru/otrasl/53-1-deyatelnost-pochtovoy-svyazi-obshchego-polzovaniya/
+23.14,Производство стекловолокна,72,67,4331867000.00,15642000.0,451,21,29.2,https://firmkarta.ru/otrasl/23-14-proizvodstvo-steklovolokna/
+23.52,Производство извести и гипса,72,64,7627506000.00,16422000.0,1159,34,47.2,https://firmkarta.ru/otrasl/23-52-proizvodstvo-izvesti-i-gipsa/
+47.63,Торговля розничная музыкальными и видеозаписями в специализированных магазинах,72,54,389747000.00,491000.0,114,27,37.5,https://firmkarta.ru/otrasl/47-63-torgovlya-roznichnaya-muzykalnymi-i/
+84.24,Деятельность по обеспечению общественного порядка и безопасности,72,67,1214746000.00,6936000.0,682,19,26.4,https://firmkarta.ru/otrasl/84-24-deyatelnost-po-obespecheniyu-obshchestvennogo/
+30.99,Производство прочих транспортных средств и оборудования,72,61,3810822000.00,7972000.0,462,25,34.7,https://firmkarta.ru/otrasl/30-99-proizvodstvo-prochikh-transportnykh-sredstv-i/
+24.41,Производство драгоценных металлов,71,59,6604898000.00,6339000.0,451,28,39.4,https://firmkarta.ru/otrasl/24-41-proizvodstvo-dragotsennykh-metallov/
+64.1,Денежное посредничество (ОКВЭД 64.1),71,49,458159000.00,,86,29,40.8,https://firmkarta.ru/otrasl/64-1-denezhnoe-posrednichestvo/
+17.11,Производство целлюлозы и древесной массы,70,61,2693611000.00,7690000.0,550,34,48.6,https://firmkarta.ru/otrasl/17-11-proizvodstvo-tsellyulozy-i-drevesnoy-massy/
+13.91,Производство трикотажного и вязаного полотна,70,61,3159459000.00,6321000.0,503,22,31.4,https://firmkarta.ru/otrasl/13-91-proizvodstvo-trikotazhnogo-i-vyazanogo-polotna/
+30.92,Производство велосипедов и инвалидных колясок,70,59,3186053000.00,3180000.0,622,22,31.4,https://firmkarta.ru/otrasl/30-92-proizvodstvo-velosipedov-i-invalidnykh-kolyasok/
+26.52,Производство часов,69,62,4099635000.00,6446500.0,1076,13,18.8,https://firmkarta.ru/otrasl/26-52-proizvodstvo-chasov/
+66.1,Деятельность вспомогательная в сфере финансовых услуг (ОКВЭД 66.1),69,61,495228000.00,983000.0,148,22,31.9,https://firmkarta.ru/otrasl/66-1-deyatelnost-vspomogatelnaya-v-sfere-finansovykh/
+35.1,Производство (ОКВЭД 35.1),67,62,2547771000.00,1807000.0,256,21,31.3,https://firmkarta.ru/otrasl/35-1-proizvodstvo-peredacha-i-raspredelenie/
+63.1,Деятельность по обработке данных (ОКВЭД 63.1),66,66,1569036000.00,3929000.0,447,16,24.2,https://firmkarta.ru/otrasl/63-1-deyatelnost-po-obrabotke-dannykh-predostavlenie/
+47.82,Торговля розничная в нестационарных торговых объектах и на рынках текстилем,66,51,920264000.00,2865000.0,128,25,37.9,https://firmkarta.ru/otrasl/47-82-torgovlya-roznichnaya-v-nestatsionarnykh/
+20.1,Производство основных химических веществ (ОКВЭД 20.1),64,56,3432636000.00,9276000.0,368,13,20.3,https://firmkarta.ru/otrasl/20-1-proizvodstvo-osnovnykh-khimicheskikh-veshchestv/
+25.71,Производство ножевых изделий и столовых приборов,64,56,1796765000.00,6518000.0,478,22,34.4,https://firmkarta.ru/otrasl/25-71-proizvodstvo-nozhevykh-izdeliy-i-stolovykh/
+23.11,Производство листового стекла,63,55,2686172000.00,7413000.0,489,31,49.2,https://firmkarta.ru/otrasl/23-11-proizvodstvo-listovogo-stekla/
+10.2,Переработка рыбы (ОКВЭД 10.2),63,59,3152782000.00,15251000.0,543,19,30.2,https://firmkarta.ru/otrasl/10-2-pererabotka-i-konservirovanie-ryby-rakoobraznykh/
+29.3,Производство комплектующих и принадлежностей для автотранспортных средств (ОКВЭД 29.3),63,54,3217422000.00,7439000.0,589,17,27.0,https://firmkarta.ru/otrasl/29-3-proizvodstvo-komplektuyushchikh-i/
+36.0,Водоснабжение (ОКВЭД 36.0),61,50,1153540000.00,2718000.0,444,19,31.1,https://firmkarta.ru/otrasl/36-0-zabor-ochistka-i-raspredelenie-vody/
+97.00,Деятельность домашних хозяйств с наемными работниками,61,52,563122000.00,1145000.0,279,22,36.1,https://firmkarta.ru/otrasl/97-00-deyatelnost-domashnikh-khozyaystv-s-naemnymi/
+25.5,Ковка (ОКВЭД 25.5),60,55,2386931000.00,4419000.0,351,21,35.0,https://firmkarta.ru/otrasl/25-5-kovka-pressovanie-shtampovka-i-profilirovanie/
+20.3,Производство красок (ОКВЭД 20.3),60,58,4830400000.00,16078000.0,532,26,43.3,https://firmkarta.ru/otrasl/20-3-proizvodstvo-krasok-lakov-i-analogichnykh/
+01.6,Деятельность вспомогательная в области производства сельскохозяйственных культур и послеуборочной обработки сельхозпродукции (ОКВЭД 01.6),59,28,333406000.00,1924500.0,96,10,16.9,https://firmkarta.ru/otrasl/01-6-deyatelnost-vspomogatelnaya-v-oblasti/
+32.20,Производство музыкальных инструментов,59,55,3192242000.00,13904000.0,535,22,37.3,https://firmkarta.ru/otrasl/32-20-proizvodstvo-muzykalnykh-instrumentov/
+24.44,Производство меди,58,46,5697196000.00,12009000.0,288,23,39.7,https://firmkarta.ru/otrasl/24-44-proizvodstvo-medi/
+11.0,Производство напитков (ОКВЭД 11.0),58,53,1919808000.00,5521000.0,473,16,27.6,https://firmkarta.ru/otrasl/11-0-proizvodstvo-napitkov/
+28.23,Производство офисной техники и оборудования (кроме компьютеров и периферийного оборудования),58,52,2639156000.00,10755500.0,323,23,39.7,https://firmkarta.ru/otrasl/28-23-proizvodstvo-ofisnoy-tekhniki-i-oborudovaniya/
+24.43,"Производство свинца, цинка и олова",58,46,5730893000.00,39201500.0,579,25,43.1,https://firmkarta.ru/otrasl/24-43-proizvodstvo-svintsa-tsinka-i-olova/
+61.30,Деятельность в области спутниковой связи,57,53,7650831000.00,30673000.0,388,14,24.6,https://firmkarta.ru/otrasl/61-30-deyatelnost-v-oblasti-sputnikovoy-svyazi/
+24.45,Производство прочих цветных металлов,57,52,5744279000.00,3926000.0,468,25,43.9,https://firmkarta.ru/otrasl/24-45-proizvodstvo-prochikh-tsvetnykh-metallov/
+10.81,Производство сахара,54,47,4598579000.00,18636000.0,584,27,50.0,https://firmkarta.ru/otrasl/10-81-proizvodstvo-sakhara/
+01.12,Выращивание риса,53,35,3930921000.00,98520000.0,813,18,34.0,https://firmkarta.ru/otrasl/01-12-vyrashchivanie-risa/
+24.34,Производство проволоки методом холодного волочения,53,44,3545368000.00,12084000.0,317,14,26.4,https://firmkarta.ru/otrasl/24-34-proizvodstvo-provoloki-metodom-kholodnogo/
+21.1,Производство фармацевтических субстанций (ОКВЭД 21.1),50,44,2913700000.00,3897000.0,304,15,30.0,https://firmkarta.ru/otrasl/21-1-proizvodstvo-farmatsevticheskikh-substantsiy/
+20.53,Производство эфирных масел,50,43,2578401000.00,4238000.0,531,16,32.0,https://firmkarta.ru/otrasl/20-53-proizvodstvo-efirnykh-masel/
+28.94,Производство машин и оборудования для изготовления текстильных,49,40,1334881000.00,12836500.0,437,21,42.9,https://firmkarta.ru/otrasl/28-94-proizvodstvo-mashin-i-oborudovaniya-dlya/
+92.23,Деятельность распространителей лотерейных билетов,48,46,548917000.00,6643000.0,259,17,35.4,https://firmkarta.ru/otrasl/92-23-deyatelnost-rasprostraniteley-lotereynykh-biletov/
+10.3,Переработка и консервирование фруктов и овощей (ОКВЭД 10.3),47,39,5297932000.00,17963000.0,622,13,27.7,https://firmkarta.ru/otrasl/10-3-pererabotka-i-konservirovanie-fruktov-i-ovoshchey/
+08.91,Добыча минерального сырья для химической промышленности и производства минеральных удобрений,47,37,900772000.00,,216,24,51.1,https://firmkarta.ru/otrasl/08-91-dobycha-mineralnogo-syrya-dlya-khimicheskoy/
+10.9,Производство готовых кормов для животных (ОКВЭД 10.9),46,42,5056592000.00,10211000.0,569,9,19.6,https://firmkarta.ru/otrasl/10-9-proizvodstvo-gotovykh-kormov-dlya-zhivotnykh/
+72.2,Научные исследования и разработки в области общественных и гуманитарных наук (ОКВЭД 72.2),46,45,1291211000.00,600000.0,194,8,17.4,https://firmkarta.ru/otrasl/72-2-nauchnye-issledovaniya-i-razrabotki-v-oblasti/
+20.51,Производство взрывчатых веществ,46,41,5326309000.00,19140000.0,594,13,28.3,https://firmkarta.ru/otrasl/20-51-proizvodstvo-vzryvchatykh-veshchestv/
+13.93,Производство ковров и ковровых изделий,45,39,2863459000.00,15631000.0,297,18,40.0,https://firmkarta.ru/otrasl/13-93-proizvodstvo-kovrov-i-kovrovykh-izdeliy/
+35.2,Производство и распределение газообразного топлива (ОКВЭД 35.2),45,35,1366839000.00,18276000.0,256,19,42.2,https://firmkarta.ru/otrasl/35-2-proizvodstvo-i-raspredelenie-gazoobraznogo-topliva/
+11.06,Производство солода,44,39,6330560000.00,16690000.0,535,17,38.6,https://firmkarta.ru/otrasl/11-06-proizvodstvo-soloda/
+05.20,Добыча и обогащение бурого угля (лигнита),44,41,2523958000.00,283000.0,365,24,54.5,https://firmkarta.ru/otrasl/05-20-dobycha-i-obogashchenie-burogo-uglya-lignita/
+87.10,Деятельность по медицинскому уходу с обеспечением проживания,43,38,773002000.00,4528000.0,259,16,37.2,https://firmkarta.ru/otrasl/87-10-deyatelnost-po-meditsinskomu-ukhodu-s/
+16.22,Производство сборных паркетных покрытий,42,32,2933383000.00,26185000.0,292,21,50.0,https://firmkarta.ru/otrasl/16-22-proizvodstvo-sbornykh-parketnykh-pokrytiy/
+06.20,Добыча природного газа и газового конденсата,42,34,3157930000.00,71000.0,252,14,33.3,https://firmkarta.ru/otrasl/06-20-dobycha-prirodnogo-gaza-i-gazovogo-kondensata/
+49.1,Деятельность железнодорожного транспорта (ОКВЭД 49.1),42,41,537866000.00,437000.0,81,20,47.6,https://firmkarta.ru/otrasl/49-1-deyatelnost-zheleznodorozhnogo-transporta/
+91.03,Деятельность по охране исторических мест и зданий,41,30,1652172000.00,8606500.0,181,10,24.4,https://firmkarta.ru/otrasl/91-03-deyatelnost-po-okhrane-istoricheskikh-mest-i/
+10.4,Производство растительных и животных масел и жиров (ОКВЭД 10.4),41,38,4604184000.00,2161500.0,369,16,39.0,https://firmkarta.ru/otrasl/10-4-proizvodstvo-rastitelnykh-i-zhivotnykh-masel-i/
+13.9,Производство прочих текстильных изделий (ОКВЭД 13.9),41,35,2397383000.00,14447000.0,451,10,24.4,https://firmkarta.ru/otrasl/13-9-proizvodstvo-prochikh-tekstilnykh-izdeliy/
+85.22,Образование высшее,40,35,64506000.00,,36,11,27.5,https://firmkarta.ru/otrasl/85-22-obrazovanie-vysshee/
+30.1,"Строительство кораблей, судов и лодок (ОКВЭД 30.1)",39,30,563230000.00,3876000.0,172,12,30.8,https://firmkarta.ru/otrasl/30-1-stroitelstvo-korabley-sudov-i-lodok/
+27.52,Производство бытовых неэлектрических приборов,39,33,1155280000.00,3839000.0,179,12,30.8,https://firmkarta.ru/otrasl/27-52-proizvodstvo-bytovykh-neelektricheskikh-priborov/
+27.1,Производство электродвигателей (ОКВЭД 27.1),39,37,1220647000.00,3410000.0,192,12,30.8,https://firmkarta.ru/otrasl/27-1-proizvodstvo-elektrodvigateley-generatorov/
+38.31,Демонтаж техники,38,25,304298000.00,2997000.0,64,16,42.1,https://firmkarta.ru/otrasl/38-31-demontazh-tekhniki-ne-podlezhashchey/
+87,Деятельность по уходу с обеспечением проживания (ОКВЭД 87),37,34,296187000.00,483500.0,99,14,37.8,https://firmkarta.ru/otrasl/87-deyatelnost-po-ukhodu-s-obespecheniem-prozhivaniya/
+35.21,Производство газа,37,32,2065199000.00,438500.0,236,18,48.6,https://firmkarta.ru/otrasl/35-21-proizvodstvo-gaza/
+23.42,Производство керамических санитарно-технических изделий,37,31,3990782000.00,39831000.0,793,14,37.8,https://firmkarta.ru/otrasl/23-42-proizvodstvo-keramicheskikh-sanitarno/
+01.64,Обработка семян для посадки,35,28,3352341000.00,16653000.0,501,5,14.3,https://firmkarta.ru/otrasl/01-64-obrabotka-semyan-dlya-posadki/
+10.42,Производство маргариновой продукции,35,35,6614921000.00,123520000.0,499,8,22.9,https://firmkarta.ru/otrasl/10-42-proizvodstvo-margarinovoy-produktsii/
+94.12,Деятельность профессиональных членских организаций,35,22,1384472000.00,195000.0,37,10,28.6,https://firmkarta.ru/otrasl/94-12-deyatelnost-professionalnykh-chlenskikh/
+27.31,Производство волоконно-оптических кабелей,34,28,751734000.00,6282000.0,167,9,26.5,https://firmkarta.ru/otrasl/27-31-proizvodstvo-volokonno-opticheskikh-kabeley/
+30.91,Производство мотоциклов,34,25,1062804000.00,142000.0,72,9,26.5,https://firmkarta.ru/otrasl/30-91-proizvodstvo-mototsiklov/
+23.9,Производство абразивных и неметаллических минеральных изделий (ОКВЭД 23.9),34,34,2995150000.00,8464000.0,260,9,26.5,https://firmkarta.ru/otrasl/23-9-proizvodstvo-abrazivnykh-i-nemetallicheskikh/
+28.24,Производство ручных инструментов с механизированным приводом,34,30,5908386000.00,61683500.0,454,11,32.4,https://firmkarta.ru/otrasl/28-24-proizvodstvo-ruchnykh-instrumentov-s/
+17.24,Производство обоев,34,32,3117920000.00,18203000.0,402,12,35.3,https://firmkarta.ru/otrasl/17-24-proizvodstvo-oboev/
+28.3,Производство машин и оборудования для сельского и лесного хозяйства (ОКВЭД 28.3),32,32,1598797000.00,16372500.0,330,16,50.0,https://firmkarta.ru/otrasl/28-3-proizvodstvo-mashin-i-oborudovaniya-dlya-selskogo/
+10.6,Производство продуктов мукомольной и крупяной промышленности (ОКВЭД 10.6),31,29,2993457000.00,13209000.0,413,8,25.8,https://firmkarta.ru/otrasl/10-6-proizvodstvo-produktov-mukomolnoy-i-krupyanoy/
+27.4,Производство электрических ламп и осветительного оборудования (ОКВЭД 27.4),31,30,1492128000.00,14661000.0,252,10,32.3,https://firmkarta.ru/otrasl/27-4-proizvodstvo-elektricheskikh-lamp-i-osvetitelnogo/
+15.2,Производство обуви (ОКВЭД 15.2),31,30,825070000.00,4774000.0,395,10,32.3,https://firmkarta.ru/otrasl/15-2-proizvodstvo-obuvi/
+28.95,Производство машин и оборудования для изготовления бумаги и картона,30,28,2614068000.00,14321000.0,441,6,20.0,https://firmkarta.ru/otrasl/28-95-proizvodstvo-mashin-i-oborudovaniya-dlya/
+18.20,Копирование записанных носителей информации,30,28,446424000.00,4422000.0,90,7,23.3,https://firmkarta.ru/otrasl/18-20-kopirovanie-zapisannykh-nositeley-informatsii/
+84.21,Деятельность международная,30,22,205110000.00,776000.0,36,12,40.0,https://firmkarta.ru/otrasl/84-21-deyatelnost-mezhdunarodnaya/
+85.12,Образование начальное общее,30,25,258336000.00,6269000.0,59,10,33.3,https://firmkarta.ru/otrasl/85-12-obrazovanie-nachalnoe-obshchee/

@@ -1,0 +1,90 @@
+region_code,region_name,msp_companies,companies_with_fin_2025,total_revenue_rub,companies_with_staff,cities_count,okved_classes_count,firmkarta_url
+77,Москва,392512,322607,31314165518000.00,282970,5,778,https://firmkarta.ru/region/moskva/
+78,Санкт-Петербург,153788,135925,9983662597000.00,120142,10,732,https://firmkarta.ru/region/sankt-peterburg/
+50,Московская область,123024,102788,7171257271000.00,90700,73,730,https://firmkarta.ru/region/moskovskaya-oblast/
+66,Свердловская область,73772,64475,4027217960000.00,54363,48,683,https://firmkarta.ru/region/sverdlovskaya-oblast/
+23,Краснодарский край,63558,54003,3403423338000.00,47843,28,659,https://firmkarta.ru/region/krasnodarskiy-kray/
+16,Республика Татарстан,61895,53546,3455590850000.00,46294,24,678,https://firmkarta.ru/region/tatarstan/
+54,Новосибирская область,55780,49059,2709249316947.00,42360,15,665,https://firmkarta.ru/region/novosibirskaya-oblast/
+63,Самарская область,47070,41368,2207434955000.00,36941,11,649,https://firmkarta.ru/region/samarskaya-oblast/
+74,Челябинская область,46653,41378,2238270667000.00,35451,30,642,https://firmkarta.ru/region/chelyabinskaya-oblast/
+52,Нижегородская область,44927,39679,2397632176000.00,34456,28,639,https://firmkarta.ru/region/nizhegorodskaya-oblast/
+2,Республика Башкортостан,42123,35879,1755132150500.00,31180,24,621,https://firmkarta.ru/region/bashkortostan/
+61,Ростовская область,39387,33869,2101907882000.00,30426,23,646,https://firmkarta.ru/region/rostovskaya-oblast/
+24,Красноярский край,36606,31671,1674004973732.00,26728,25,598,https://firmkarta.ru/region/krasnoyarskiy-kray/
+25,Приморский край,33438,28421,1799228479000.00,24069,12,592,https://firmkarta.ru/region/primorskiy-kray/
+59,Пермский край,31537,27687,1418048083000.00,23834,25,627,https://firmkarta.ru/region/permskiy-kray/
+38,Иркутская область,27173,22975,1136139977000.00,20089,22,591,https://firmkarta.ru/region/irkutskaya-oblast/
+36,Воронежская область,25409,22401,1663419964000.00,19913,15,594,https://firmkarta.ru/region/voronezhskaya-oblast/
+72,Тюменская область,25159,22066,1167904289000.00,18964,5,577,https://firmkarta.ru/region/tyumenskaya-oblast/
+22,Алтайский край,24182,20522,1163598832000.00,17723,12,596,https://firmkarta.ru/region/altayskiy-kray/
+39,Калининградская область,22512,20255,988083687000.00,17049,23,591,https://firmkarta.ru/region/kaliningradskaya-oblast/
+47,Ленинградская область,21097,17871,1184825249268.00,15657,53,598,https://firmkarta.ru/region/leningradskaya-oblast/
+64,Саратовская область,21057,17561,882337550000.00,15667,21,583,https://firmkarta.ru/region/saratovskaya-oblast/
+42,Кемеровская область - Кузбасс,20417,17664,866468206000.00,15955,38,557,https://firmkarta.ru/region/kuzbass/
+27,Хабаровский край,20152,16584,1043477963000.00,14377,7,525,https://firmkarta.ru/region/khabarovskiy-kray/
+18,Удмуртская Республика,19935,17261,883697277000.00,14420,6,574,https://firmkarta.ru/region/udmurtiya/
+26,Ставропольский край,19465,16627,954148290000.00,14851,19,552,https://firmkarta.ru/region/stavropolskiy-kray/
+55,Омская область,19423,16673,827834543000.00,15126,6,573,https://firmkarta.ru/region/omskaya-oblast/
+91,Республика Крым,18984,15317,702263562903.00,13209,15,493,https://firmkarta.ru/region/krym/
+76,Ярославская область,18457,16253,750419791978.00,14266,11,590,https://firmkarta.ru/region/yaroslavskaya-oblast/
+35,Вологодская область,17364,14378,646739688361.00,11199,18,546,https://firmkarta.ru/region/vologodskaya-oblast/
+34,Волгоградская область,16714,14837,676868076000.00,13271,19,555,https://firmkarta.ru/region/volgogradskaya-oblast/
+31,Белгородская область,15626,13719,831930550000.00,12069,11,547,https://firmkarta.ru/region/belgorodskaya-oblast/
+69,Тверская область,15470,13302,611767322000.00,11525,39,572,https://firmkarta.ru/region/tverskaya-oblast/
+86,Ханты-Мансийский автономный округ - Югра,15253,13093,835126450000.00,11243,17,495,https://firmkarta.ru/region/yugra/
+71,Тульская область,14889,13142,678954429000.00,11675,19,568,https://firmkarta.ru/region/tulskaya-oblast/
+67,Смоленская область,14576,12598,720970592000.00,11127,15,540,https://firmkarta.ru/region/smolenskaya-oblast/
+43,Кировская область,14437,12100,489579480000.00,10137,20,554,https://firmkarta.ru/region/kirovskaya-oblast/
+56,Оренбургская область,14415,12086,1262848798000.00,10786,14,529,https://firmkarta.ru/region/orenburgskaya-oblast/
+70,Томская область,14386,12230,500880078000.00,10155,6,538,https://firmkarta.ru/region/tomskaya-oblast/
+33,Владимирская область,13944,12104,630115112000.00,10426,31,556,https://firmkarta.ru/region/vladimirskaya-oblast/
+37,Ивановская область,13782,12219,601819207000.00,10029,17,533,https://firmkarta.ru/region/ivanovskaya-oblast/
+73,Ульяновская область,12951,10928,564433452000.00,9471,6,544,https://firmkarta.ru/region/ulyanovskaya-oblast/
+40,Калужская область,12558,10907,656142778962.00,9236,22,550,https://firmkarta.ru/region/kaluzhskaya-oblast/
+62,Рязанская область,12530,10939,672987339000.00,9615,13,565,https://firmkarta.ru/region/ryazanskaya-oblast/
+21,Чувашская Республика,11888,10459,565100469000.00,9157,9,529,https://firmkarta.ru/region/chuvashiya/
+5,Республика Дагестан,11823,6915,360876591000.00,6694,10,516,https://firmkarta.ru/region/dagestan/
+58,Пензенская область,11192,9579,535883921000.00,8468,13,517,https://firmkarta.ru/region/penzenskaya-oblast/
+14,Республика Саха (Якутия),10539,8146,528731855000.00,6410,13,478,https://firmkarta.ru/region/yakutiya/
+48,Липецкая область,10427,8882,597344094000.00,7833,8,486,https://firmkarta.ru/region/lipetskaya-oblast/
+29,Архангельская область,9514,7863,327808815000.00,6226,13,485,https://firmkarta.ru/region/arkhangelskaya-oblast/
+28,Амурская область,9165,7687,428409162000.00,6363,11,457,https://firmkarta.ru/region/amurskaya-oblast/
+10,Республика Карелия,8951,7334,266853350000.00,6150,13,457,https://firmkarta.ru/region/kareliya/
+3,Республика Бурятия,8715,7392,344010721000.00,6031,6,499,https://firmkarta.ru/region/buryatiya/
+32,Брянская область,8182,7298,445036876000.00,6736,17,487,https://firmkarta.ru/region/bryanskaya-oblast/
+93,Донецкая Народная Республика,8134,6338,239371162000.00,5995,25,397,https://firmkarta.ru/region/dnr/
+46,Курская область,8009,6798,352695521000.00,5982,10,498,https://firmkarta.ru/region/kurskaya-oblast/
+51,Мурманская область,7812,6599,270085491000.00,5247,16,431,https://firmkarta.ru/region/murmanskaya-oblast/
+65,Сахалинская область,7218,6078,361815610000.00,5249,15,415,https://firmkarta.ru/region/sakhalinskaya-oblast/
+68,Тамбовская область,6884,6106,319348672000.00,5411,8,450,https://firmkarta.ru/region/tambovskaya-oblast/
+44,Костромская область,6859,5928,288559969000.00,5266,12,480,https://firmkarta.ru/region/kostromskaya-oblast/
+92,Севастополь,6857,5859,217150954000.00,4923,2,404,https://firmkarta.ru/region/sevastopol/
+75,Забайкальский край,6837,5599,315452468000.00,4584,11,456,https://firmkarta.ru/region/zabaykalskiy-kray/
+11,Республика Коми,6653,5755,195716268000.00,4925,10,424,https://firmkarta.ru/region/komi/
+30,Астраханская область,6464,5514,245126008000.00,4966,6,428,https://firmkarta.ru/region/astrakhanskaya-oblast/
+57,Орловская область,6226,5417,254839805000.00,4691,8,467,https://firmkarta.ru/region/orlovskaya-oblast/
+20,Чеченская Республика,6215,4213,445554590000.00,3992,11,426,https://firmkarta.ru/region/chechnya/
+53,Новгородская область,6145,5370,257683704000.00,4595,11,457,https://firmkarta.ru/region/novgorodskaya-oblast/
+60,Псковская область,5970,5148,223110495000.00,4422,14,479,https://firmkarta.ru/region/pskovskaya-oblast/
+12,Республика Марий Эл,5948,5269,285227631000.00,4602,4,465,https://firmkarta.ru/region/mariy-el/
+45,Курганская область,5688,4674,257621892000.00,4128,9,450,https://firmkarta.ru/region/kurganskaya-oblast/
+13,Республика Мордовия,5568,4877,247719909000.00,4255,7,432,https://firmkarta.ru/region/mordoviya/
+7,Кабардино-Балкарская Республика,5508,4012,186753039000.00,3916,8,449,https://firmkarta.ru/region/kabardino-balkariya/
+15,Республика Северная Осетия - Алания,5005,3635,150241679000.00,3207,6,431,https://firmkarta.ru/region/severnaya-osetiya/
+41,Камчатский край,4818,4028,217147227000.00,3094,3,375,https://firmkarta.ru/region/kamchatskiy-kray/
+8,Республика Калмыкия,4492,3387,146488858000.00,2762,3,368,https://firmkarta.ru/region/kalmykiya/
+94,Луганская Народная Республика,4180,3340,197826098029.00,2978,26,310,https://firmkarta.ru/region/lnr/
+19,Республика Хакасия,4146,3592,149734864000.00,2968,5,430,https://firmkarta.ru/region/khakasiya/
+89,Ямало-Ненецкий автономный округ,3972,3277,255760408000.00,2852,8,322,https://firmkarta.ru/region/yanao/
+1,Республика Адыгея,3285,2803,195037536000.00,2503,2,390,https://firmkarta.ru/region/adygeya/
+9,Карачаево-Черкесская Республика,2667,2167,88603079000.00,1870,4,321,https://firmkarta.ru/region/karachaevo-cherkesiya/
+6,Республика Ингушетия,2660,1656,86845020000.00,1703,7,347,https://firmkarta.ru/region/ingushetiya/
+90,Запорожская область,2312,1529,68826457000.00,1363,10,253,https://firmkarta.ru/region/zaporozhskaya-oblast/
+4,Республика Алтай,2274,1831,72168759000.00,1566,1,303,https://firmkarta.ru/region/altay-respublika/
+49,Магаданская область,2141,1783,167744057000.00,1484,2,274,https://firmkarta.ru/region/magadanskaya-oblast/
+95,Херсонская область,1408,773,30247753000.00,616,17,189,https://firmkarta.ru/region/khersonskaya-oblast/
+17,Республика Тыва,1317,920,38369068000.00,775,5,231,https://firmkarta.ru/region/tyva/
+79,Еврейская автономная область,952,806,25128553000.00,641,2,247,https://firmkarta.ru/region/evreyskaya-ao/
+87,Чукотский автономный округ,493,395,28551555000.00,330,3,137,https://firmkarta.ru/region/chukotka/
+83,Ненецкий автономный округ,491,378,18949327000.00,308,1,144,https://firmkarta.ru/region/nenetskiy-ao/
